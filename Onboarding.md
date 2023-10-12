@@ -1,3 +1,7 @@
+use https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps
+
+
+deprecated
 # Onboarding to GCP
 ## Full Automation
 - All up: bootstrap project creation, GKE cluster creation, LZ packages deployment
