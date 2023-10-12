@@ -23,7 +23,9 @@ The landing zone comes up with near production level constraints - it helps to t
 
 ### Organization Policy Overrides
 Ref: https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/550
+
 Organization policies like the resource location restriction **constraints/gcp.resourceLocations** in https://console.cloud.google.com/iam-admin/orgpolicies/gcp-resourceLocations needs an override at the org, folder or project level if you are experimenting with resource in other regions.
+
 The following kcc based services account has write access to organization policies
 ```
 policies-sa@kcc-kls-cluster3.iam.gserviceaccount.com
@@ -34,6 +36,7 @@ However if you wish to have more than list rights on your own user identity acco
 **roles/orgpolicy.policyAdmin**
 
 Before....
+
 <img width="994" alt="Screenshot 2023-10-12 at 2 18 33 PM" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/94715080/6f2804ed-385d-4cfc-8ccb-5ad8714dbb3c">
 
 #### GCloud
