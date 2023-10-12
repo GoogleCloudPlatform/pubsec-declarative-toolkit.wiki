@@ -1,3 +1,21 @@
+
+# Onboarding to GCP
+## Full Automation
+- All up: bootstrap project creation, GKE cluster creation, LZ packages deployment
+- All down: (more of a developer workflow)
+## New GCP Organization
+
+# Setup/Deployment
+## 1 - Bootstrap Project
+## 2 - KCC GKE Cluster Deployment
+## 3 - KCC LZ V2 Package Deployments
+
+# Deletion/Teardown
+## Deleting an individual GCP service
+## Deleting KCC Packages
+## Deleting the KCC GKE cluster
+## Stopping/Restarting the KCC GKE cluster
+# Workarounds/Triage
 # Developer / DevOps Throughput
 
 ## Developer Configuration - Relaxed Constraints
@@ -19,3 +37,7 @@ gcloud projects add-iam-policy-binding $PROJECT_ID --member=user:$USER_EMAIL --r
 or
 gcloud organizations add-iam-policy-binding $ORG_ID --member=user:$USER_EMAIL --role=roles/orgpolicy.policyAdmin
 ```
+
+# Workflow Examples
+## Developer Workflows
+# Links
