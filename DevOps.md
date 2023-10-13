@@ -36,12 +36,51 @@ create a default big query table - in this case one of my GPS data exports
 
 ```
 biometric:benchmark michaelobrien$ export GOOGLE_CLOUD_PROJECT=bigquery-ol
+
 biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN" \
 >   "https://www.googleapis.com/bigquery/v2/projects/$GOOGLE_CLOUD_PROJECT/datasets"
 {
   "kind": "bigquery#datasetList",
   "etag": "irRvAdMvQcDWywbnuMPyBg==",
   "datasets": [
+    {
+      "kind": "bigquery#dataset",
+      "id": "bigquery-ol:rollerblade",
+      "datasetReference": {
+        "datasetId": "rollerblade",
+        "projectId": "bigquery-ol"
+      },
+      "location": "northamerica-northeast1"
+    }
+  ]
+}
+curl -H "Authorization: Bearer $ACCESS_TOKEN"  https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-ol/datasets/rollerblade
+{
+  "kind": "bigquery#dataset",
+  "etag": "YGr4j2cVE8o77F0DFWySFg==",
+  "id": "bigquery-ol:rollerblade",
+  "selfLink": "https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-ol/datasets/rollerblade",
+  "datasetReference": {
+    "datasetId": "rollerblade",
+    "projectId": "bigquery-ol"
+  },
+  ...
+}
+
+biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN"  https://bigquery.googleapis.com/bigquery/v2/projects/bigquery-ol/datasets/rollerblade/tables/rollerblade/data?maxResults=2
+{
+  "kind": "bigquery#tableDataList",
+  "etag": "wVKEep3xEdb51S3g1w7o3w==",
+  "totalRows": "4331",
+  "pageToken": "BHGUBPMJRIAQAAASAUIIBAEAAUNAICACCABCB77777777777757SUACKQAAQUSYKCYFAWYTJM5YXKZLSPEWW63ARQX7PZB65AAAAAEQLOJXWY3DFOJRGYYLEMUNCINLEHE2GIYTEHEWWMMJUMUWTIM3GMQWTQZJQMYWTEMJVGFRWEOJTME3DMMQSBNZG63DMMVZGE3DBMRSRUJBYG5RTQNZUGM3S2YZZGBSC2NBWGVTC2OJYGA4C2ZJXGY4WGMBTGRSGEMLE",
+  "rows": [
+    {
+      "f": [
+        {
+          "v": "45.424712"
+        },
+        {
+          "v": "-75.698209"
 ```
 
 
