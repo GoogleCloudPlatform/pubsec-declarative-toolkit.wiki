@@ -9,17 +9,19 @@
 - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/559
 ### Google Cloud Shell
 - development environment out of the box.  http://shell.cloud.google.com/ Note the 180 day file system reset (log in at least once per H1/H2) and the 50 hour/week quota - 
-### Local Development - Manual
 ### Local Development - Containerized
 We have a containerized Dockerfile dev environment referenced in gcp-tools https://github.com/ssc-spc-ccoe-cei/gcp-tools/tree/main/devcontainer
+### Local Development - Manual
+#### Setup gcloud SDK
+- https://cloud.google.com/sdk/docs/install
 
 ## Google API Calls
 ### Local to GCP API calls over public IPs
 
-get auth token
-https://cloud.google.com/bigquery/docs/authorization
-https://cloud.google.com/docs/authentication/provide-credentials-adc#how-to
-https://github.com/GoogleCloudPlatform/shell-samples/blob/HEAD/bigquery/authorization/snippets.sh
+#### Get Authorization Token
+- https://cloud.google.com/bigquery/docs/authorization
+- https://cloud.google.com/docs/authentication/provide-credentials-adc#how-to
+- https://github.com/GoogleCloudPlatform/shell-samples/blob/HEAD/bigquery/authorization/snippets.sh
 ```
 gcloud auth application-default login
 ```
