@@ -126,6 +126,7 @@ biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN"
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/494#issuecomment-1715822826
 
 ### GCP SDK Developer Guide
+- see https://github.com/cloud-quickstart/gcp-landing-zone#authenticate
 - Refer to https://cloud.google.com/java/docs/reference
 - https://cloud.google.com/storage/docs/reference/libraries#client-libraries-install-java
 - https://github.com/googleapis/google-cloud-java
