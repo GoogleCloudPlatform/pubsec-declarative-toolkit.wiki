@@ -11,5 +11,8 @@ https://docs.google.com/presentation/d/13sjT2tJ4yLIYGRREE3wBrylB1OvcEMpKdquVuJB_
 - pubsec-declarative-toolkit LZ docs
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/README.md
 
+## Networking
+- VPN example https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/494
+- partner interconnect https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/298
 
 ## Security and Compliance
