@@ -46,6 +46,7 @@ biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN"
 
 
 ### Local to GCP API calls over private IPs in a PSC (Private Service Connect) Configuration
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/494#issuecomment-1715822826
 
 ### GCP SDK Developer Guide
 - Refer to https://cloud.google.com/java/docs/reference
