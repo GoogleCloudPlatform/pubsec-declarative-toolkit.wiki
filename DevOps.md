@@ -5,6 +5,51 @@
 - All down: (more of a developer workflow)
 ## New GCP Organization
 
+## Developer Configuration
+- see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/559
+### Google Cloud Shell
+- development environment out of the box.  http://shell.cloud.google.com/ Note the 180 day file system reset (log in at least once per H1/H2) and the 50 hour/week quota - 
+### Local Development - Manual
+### Local Development - Containerized
+We have a containerized Dockerfile dev environment referenced in gcp-tools https://github.com/ssc-spc-ccoe-cei/gcp-tools/tree/main/devcontainer
+
+## Google API Calls
+### Local to GCP API calls over public IPs
+
+get auth token
+https://cloud.google.com/bigquery/docs/authorization
+https://cloud.google.com/docs/authentication/provide-credentials-adc#how-to
+https://github.com/GoogleCloudPlatform/shell-samples/blob/HEAD/bigquery/authorization/snippets.sh
+```
+gcloud auth application-default login
+```
+after we work with
+```
+gcloud auth application-default print-access-token
+ACCESS_TOKEN="$(gcloud auth application-default print-access-token)"
+```
+create a default big query table - in this case one of my GPS data exports
+[201611185_gps_distinct_rollerblad.csv](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/files/12587461/201611185_gps_distinct_rollerblad.csv)
+<img width="1823" alt="Screenshot 2023-09-12 at 10 18 49" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/24a13d31-82e3-44df-b733-cd301a356216">
+
+```
+biometric:benchmark michaelobrien$ export GOOGLE_CLOUD_PROJECT=bigquery-ol
+biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN" \
+>   "https://www.googleapis.com/bigquery/v2/projects/$GOOGLE_CLOUD_PROJECT/datasets"
+{
+  "kind": "bigquery#datasetList",
+  "etag": "irRvAdMvQcDWywbnuMPyBg==",
+  "datasets": [
+```
+
+
+### Local to GCP API calls over private IPs in a PSC (Private Service Connect) Configuration
+
+### GCP SDK Developer Guide
+- Refer to https://cloud.google.com/java/docs/reference
+- https://cloud.google.com/storage/docs/reference/libraries#client-libraries-install-java
+- https://github.com/googleapis/google-cloud-java
+
 # Setup/Deployment
 ## 1 - Bootstrap Project
 ## 2 - KCC GKE Cluster Deployment
