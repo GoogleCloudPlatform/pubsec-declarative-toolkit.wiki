@@ -15,6 +15,44 @@ We have a containerized Dockerfile dev environment referenced in gcp-tools https
 #### Setup gcloud SDK
 - https://cloud.google.com/sdk/docs/install
 
+#### Local Development - CSP VM
+
+##### Local GCP SDK docs - using a separate ubuntu VM on AWS
+- create a VM (with ssh key)
+- create EIP
+- associate EIP
+- ssh from local laptop
+
+```
+michaelobrien@mbp7 gcp-tools % dig bastion.obrienlabs.cloud
+bastion.obrienlabs.cloud. 212	IN	A	54.167.180.91
+michaelobrien@mbp7 gcp-tools % ssh ubuntu@bastion.obrienlabs.cloud
+```
+follow the linux (not the debian/ubuntu) version - even for ubuntu (via curl/tar)
+https://cloud.google.com/sdk/docs/install#linux
+
+Install the gcloud CLI
+```
+curl -O https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-cli-450.0.0-linux-x86_64.tar.gz
+# will take about a min
+tar -xf google-cloud-cli-450.0.0-linux-x86_64.tar.gz
+
+ubuntu@ip-172-31-46-142:~$ ./google-cloud-sdk/install.sh
+Welcome to the Google Cloud CLI!
+Your current Google Cloud CLI version is: 450.0.0
+The latest available version is: 450.0.0
+ubuntu@ip-172-31-46-142:~$ source ~/.bashrc
+ubuntu@ip-172-31-46-142:~$ gcloud version
+Google Cloud SDK 450.0.0
+bq 2.0.98
+bundled-python3-unix 3.9.16
+core 2023.10.06
+gcloud-crc32c 1.0.0
+gsutil 5.26
+
+$ gcloud components update
+
+```
 ## Google API Calls
 ### Local to GCP API calls over public IPs
 
