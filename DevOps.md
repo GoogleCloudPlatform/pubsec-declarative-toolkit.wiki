@@ -12,6 +12,7 @@
 ### Local Development - Containerized
 We have a containerized Dockerfile dev environment referenced in gcp-tools https://github.com/ssc-spc-ccoe-cei/gcp-tools/tree/main/devcontainer
 ### Local Development - Manual
+- see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/559
 #### Setup gcloud SDK
 - https://cloud.google.com/sdk/docs/install
 
