@@ -43,6 +43,10 @@ add to pom.xml as usual
 ```
 
 #### Run a GCP GCS example
+
+http://localhost:8080/nbi/swagger-ui.html#/application-service-controller
+
+<img width="1690" alt="Screenshot 2023-10-16 at 12 58 26" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/eb340723-2417-46ba-a73e-90e60a835ab7">
 ```
 
 @Service
