@@ -13,6 +13,101 @@
 We have a containerized Dockerfile dev environment referenced in gcp-tools https://github.com/ssc-spc-ccoe-cei/gcp-tools/tree/main/devcontainer
 ### Local Development - Manual
 - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/559
+
+#### Use ADC credentials via SA
+https://cloud.google.com/docs/authentication/client-libraries
+https://cloud.google.com/docs/authentication/client-libraries#java
+
+set maven 
+https://cloud.google.com/storage/docs/reference/libraries
+
+add to pom.xml as usual
+```
+<dependencyManagement>
+  <dependencies>
+    <dependency>
+      <groupId>com.google.cloud</groupId>
+      <artifactId>libraries-bom</artifactId>
+      <version>26.24.0</version>
+      <type>pom</type>
+      <scope>import</scope>
+    </dependency>
+  </dependencies>
+</dependencyManagement>
+
+<dependencies>
+  <dependency>
+    <groupId>com.google.cloud</groupId>
+    <artifactId>google-cloud-storage</artifactId>
+  </dependency>
+```
+
+#### Run a GCP GCS example
+```
+
+@Service
+public class ApplicationService implements ApplicationServiceLocal {
+
+	@Override
+	public String health() {
+		return "OK";
+	}
+
+	@Override
+	public String gcp() {
+		try {
+			authenticateImplicitWithAdc("gen-ai-old");
+		} catch (IOException io) {
+			System.out.println(io.getMessage());
+		}
+		return "gcp";
+	}
+	
+	// https://cloud.google.com/docs/authentication/client-libraries#java
+	private void authenticateImplicitWithAdc(String project) throws IOException {
+
+		    // *NOTE*: Replace the client created below with the client required for your application.
+		    // Note that the credentials are not specified when constructing the client.
+		    // Hence, the client library will look for credentials using ADC.
+		    //
+		    // Initialize client that will be used to send requests. This client only needs to be created
+		    // once, and can be reused for multiple requests.
+		    Storage storage = StorageOptions.newBuilder().setProjectId(project).build().getService();
+
+		    System.out.println("Buckets:");
+		    Page<Bucket> buckets = storage.list();
+		    for (Bucket bucket : buckets.iterateAll()) {
+		      System.out.println(bucket.toString());
+		    }
+		    System.out.println("Listed all storage buckets.");
+		  }
+	
+	  
+	@Override
+	public String forward() {
+		// TODO Auto-generated method stub
+		return "OK";
+	}
+}
+
+
+2023-10-16 12:46:34.327 DEBUG 61449 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/nbi/app/gcp", parameters={}
+2023-10-16 12:46:34.328 DEBUG 61449 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to global.packet.magellan.controller.ApplicationServiceController#getGCP()
+Buckets:
+Bucket{name=gen-ai-old}
+Listed all storage buckets.
+2023-10-16 12:46:34.992 DEBUG 61449 --- [nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Using 'text/plain', given [*/*] and supported [text/plain, */*, text/plain, */*, application/json, application/*+json, application/json, application/*+json, application/x-jackson-smile, application/cbor]
+2023-10-16 12:46:34.992 DEBUG 61449 --- [nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Writing ["gcp"]
+2023-10-16 12:46:34.993 DEBUG 61449 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-16 12:46:35.013 DEBUG 61449 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/nbi/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-600.woff2", parameters={}
+2023-10-16 12:46:35.014 DEBUG 61449 --- [nio-8080-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-16 12:46:35.016 DEBUG 61449 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+```
+
+Working ADC GCP for GCS example from above
+https://github.com/obrienlabs/magellan/commit/554164ff0fd09e59abcc174eaf5b834b75bd3579
+
+
 #### Setup gcloud SDK
 - https://cloud.google.com/sdk/docs/install
 
