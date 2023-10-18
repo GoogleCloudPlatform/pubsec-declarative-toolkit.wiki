@@ -47,54 +47,7 @@ add to pom.xml as usual
 http://localhost:8080/nbi/swagger-ui.html#/application-service-controller
 
 <img width="1690" alt="Screenshot 2023-10-16 at 12 58 26" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/eb340723-2417-46ba-a73e-90e60a835ab7">
-```
-
-@Service
-public class ApplicationService implements ApplicationServiceLocal {
-
-	@Override
-	public String health() {
-		return "OK";
-	}
-
-	@Override
-	public String gcp() {
-		try {
-			authenticateImplicitWithAdc("gen-ai-old");
-		} catch (IOException io) {
-			System.out.println(io.getMessage());
-		}
-		return "gcp";
-	}
-	
-	// https://cloud.google.com/docs/authentication/client-libraries#java
-	private void authenticateImplicitWithAdc(String project) throws IOException {
-
-		    // *NOTE*: Replace the client created below with the client required for your application.
-		    // Note that the credentials are not specified when constructing the client.
-		    // Hence, the client library will look for credentials using ADC.
-		    //
-		    // Initialize client that will be used to send requests. This client only needs to be created
-		    // once, and can be reused for multiple requests.
-		    Storage storage = StorageOptions.newBuilder().setProjectId(project).build().getService();
-
-		    System.out.println("Buckets:");
-		    Page<Bucket> buckets = storage.list();
-		    for (Bucket bucket : buckets.iterateAll()) {
-		      System.out.println(bucket.toString());
-		    }
-		    System.out.println("Listed all storage buckets.");
-		  }
-	
-	  
-	@Override
-	public String forward() {
-		// TODO Auto-generated method stub
-		return "OK";
-	}
-}
-```
-
+`
 
 Working ADC GCP for GCS example from above
 https://github.com/obrienlabs/magellan/commit/554164ff0fd09e59abcc174eaf5b834b75bd3579
