@@ -5,8 +5,49 @@
 - 2 see landing zone install docs in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/README.md#2-create-your-landing-zone
 
 
-### Automation procedure
+## Automation procedure
 see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/446
+
+# Scenarios
+- workflow 1 - shut down cluster only (create kcc cluster - create lz (render kpt lz packages) - delete kcc cluster - recreate cluster (automatically acquire gcp resources)
+- workflow 2 - shut down lz and cluster (create kcc cluster - create lz (render kpt lz packages) - delete lz packages - delete kcc cluster 
+
+**prereq** = billing quota above 5, liens commented in the code, org polices (gatekeeper) omitted
+
+**create kcc cluster** = 
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/dev/solutions/landing-zone/deployment.sh#L107
+```
+gcloud anthos config controller get-credentials $CLUSTER  --location $REGION
+```
+but use
+https://github.com/ssc-spc-ccoe-cei/gcp-tools/blob/main/scripts/bootstrap/setup-kcc.sh
+```
+gcloud anthos config controller create "$CLUSTER" --location "$REGION" --network "$NETWORK" --subnet "$SUBNET" --master-ipv4-cidr-block="172.16.0.128/28" --full-management "${args[@]}"
+else
+```
+
+**create lz** = 
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/dev/solutions/landing-zone/deployment.sh#L165
+```
+# packages core-landing-zone, client-landing-zone, client-setup, project/hub-env
+kpt live init core-landing-zone --namespace config-control --force
+kpt fn render core landing-zone
+kpt live apply core-landing-zone --reconcile-timeout=2m --output=table
+
+```
+
+**delete lz** = (including liens)
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/dev/solutions/landing-zone/deployment.sh#L198C8-L198C8
+```
+gcloud alpha resource-manager liens delete $NONPROD_LIEN # all 3
+kpt live destroy core-landing-zone
+```
+
+**delete kcc cluster** = 
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/dev/solutions/landing-zone/deployment.sh#L206
+```
+gcloud anthos config controller delete --location $REGION $CLUSTER --quiet
+```
 
 
 
