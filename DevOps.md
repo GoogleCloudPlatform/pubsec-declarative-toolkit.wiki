@@ -1,3 +1,14 @@
+# Quickstart
+## Install the KCC cluster and minimal set of Landing Zone packages
+- 0 overview https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/README.md#quickstart
+- 1 see kcc cluster install script in https://github.com/ssc-spc-ccoe-cei/gcp-tools/blob/main/scripts/bootstrap/setup-kcc.sh
+- 2 see landing zone install docs in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/README.md#2-create-your-landing-zone
+
+
+### Automation procedure
+see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/446
+
+
 
 # Onboarding to GCP
 ## Full Automation
