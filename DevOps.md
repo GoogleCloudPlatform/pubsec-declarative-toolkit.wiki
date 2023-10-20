@@ -52,6 +52,8 @@ gcloud anthos config controller delete --location $REGION $CLUSTER --quiet
 
 
 # Onboarding to GCP
+## GCP Account and Organization
+- see example at https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/534
 ## Full Automation
 - All up: bootstrap project creation, GKE cluster creation, LZ packages deployment
 - All down: (more of a developer workflow)
