@@ -11,6 +11,14 @@ https://docs.google.com/presentation/d/13sjT2tJ4yLIYGRREE3wBrylB1OvcEMpKdquVuJB_
 - pubsec-declarative-toolkit LZ docs
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/README.md
 
+## Config Controller (KRM) and Config Sync (CSR/Git)
+- CC get resource status https://cloud.google.com/config-connector/docs/how-to/monitoring-your-resources#listing_all_resources
+- CFT https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/tree/master/config-connector/solutions
+- KCC https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions
+- Simple PubSub example to get familiar with https://cloud.google.com/config-connector/docs/how-to/getting-started
+- KPT reference https://kpt.dev/reference/schema/plan/
+- Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
+
 ## Networking
 - VPN example https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/494
 - partner interconnect https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/298
