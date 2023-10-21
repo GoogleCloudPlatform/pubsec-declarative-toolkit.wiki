@@ -119,6 +119,29 @@ https://github.com/obrienlabs/magellan/commit/554164ff0fd09e59abcc174eaf5b834b75
 #### Setup gcloud SDK
 - https://cloud.google.com/sdk/docs/install
 
+#### Local Development - on premise system
+Install the gcloud CLI
+
+Authenticate
+```
+gcloud auth login
+```
+
+Set Project
+```
+gcloud config set project <project_id>
+```
+
+Configure API quota
+```
+gcloud auth application-default set-quota-project <project_id>
+```
+
+Add Roles
+```
+gcloud organizations add-iam-policy-binding $ORG_ID --member=user:$SUPER_ADMIN_EMAIL --role=roles/logging.admin --quiet 
+``` 
+
 #### Local Development - CSP VM
 
 ##### Local GCP SDK docs - using a separate ubuntu VM on AWS
