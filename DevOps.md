@@ -368,7 +368,7 @@ see https://cloud.google.com/config-connector/docs/reference/overview
 ```
 michael@cloudshell:~/kcc-oi/github/pubsec-declarative-toolkit/solutions (kcc-oi-629)$ kubectl get crds --selector cnrm.cloud.google.com/managed-by-kcc=true | grep folder
 folders.resourcemanager.cnrm.cloud.google.com  
-
+```
 ## Checking cnrm logs
 ```
 kubectl logs cnrm-controller-manager-an2pybqaeabb4z3gjrpq-0 -n cnrm-system
