@@ -351,7 +351,6 @@ Annotations:  cnrm.cloud.google.com/blueprint: kpt-pkg-fn-live
               internal.kpt.dev/upstream-identifier: iam.cnrm.cloud.google.com|IAMCustomRole|config-control|hub-fortigatesdnreader-role
 API Version:  iam.cnrm.cloud.google.com/v1beta1
 Kind:         IAMCustomRole
-...
 Status:
   Conditions:
     Last Transition Time:  2023-08-15T02:26:01Z
