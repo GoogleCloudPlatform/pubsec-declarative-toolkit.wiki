@@ -353,4 +353,9 @@ Status:
     Last Transition Time:  2023-08-15T02:26:01Z
     Message:               Update call failed: error fetching live state: error reading underlying resource: summary: Error when reading or editing organizations/123456789012/roles/FortigateSdnViewer: googleapi: Error 403: You don't have permission to get the role at organizations/123456789012/roles/FortigateSdnViewer.
 ```
+
+## Deployment: checking on folders
+- note deletion of child folder trees is not directly supported.
+- "There is a known issue where you cannot delete a Folder and its child Folder or Project resources at the same time. That is, you must either delete the parent Folder and wait for it to be gone from the Kubernetes API Server first or delete the children and wait for them to be gone from the Kubernetes API Server first."
+- https://cloud.google.com/config-connector/docs/reference/resource-docs/resourcemanager/folder
 # Links
