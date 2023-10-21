@@ -12,7 +12,6 @@ Follow the original config controller docs...
 - https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#local-shell
 - https://cloud.google.com/anthos-config-management/docs/how-to/config-controller-setup
 ## 
-## 
 
 ## Automation procedure
 see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/446
@@ -63,6 +62,7 @@ gcloud anthos config controller delete --location $REGION $CLUSTER --quiet
 # Onboarding to GCP
 ## GCP Account and Organization
 - see example at https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/534
+
 ## Full Automation
 - All up: bootstrap project creation, GKE cluster creation, LZ packages deployment
 - All down: (more of a developer workflow)
@@ -72,8 +72,10 @@ gcloud anthos config controller delete --location $REGION $CLUSTER --quiet
 - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/559
 ### Google Cloud Shell
 - development environment out of the box.  http://shell.cloud.google.com/ Note the 180 day file system reset (log in at least once per H1/H2) and the 50 hour/week quota - 
+
 ### Local Development - Containerized
 We have a containerized Dockerfile dev environment referenced in gcp-tools https://github.com/ssc-spc-ccoe-cei/gcp-tools/tree/main/devcontainer
+
 ### Local Development - Manual
 - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/559
 
@@ -124,7 +126,20 @@ Install the gcloud CLI
 
 Authenticate
 ```
+Don't use CLI auth
 gcloud auth login
+
+use ADC
+gcloud auth application-default login
+```
+Add Roles
+```
+gcloud organizations add-iam-policy-binding $ORG_ID --member=user:$SUPER_ADMIN_EMAIL --role=roles/logging.admin --quiet 
+``` 
+
+Configure API quota
+```
+gcloud auth application-default set-quota-project <project_id>
 ```
 
 Set Project
@@ -132,15 +147,9 @@ Set Project
 gcloud config set project <project_id>
 ```
 
-Configure API quota
-```
-gcloud auth application-default set-quota-project <project_id>
-```
 
-Add Roles
-```
-gcloud organizations add-iam-policy-binding $ORG_ID --member=user:$SUPER_ADMIN_EMAIL --role=roles/logging.admin --quiet 
-``` 
+
+
 
 #### Local Development - CSP VM
 
