@@ -361,4 +361,27 @@ Status:
 - note deletion of child folder trees is not directly supported.
 - "There is a known issue where you cannot delete a Folder and its child Folder or Project resources at the same time. That is, you must either delete the parent Folder and wait for it to be gone from the Kubernetes API Server first or delete the children and wait for them to be gone from the Kubernetes API Server first."
 - https://cloud.google.com/config-connector/docs/reference/resource-docs/resourcemanager/folder
+
+## Deployment: check CRDs managed by config connector
+see https://cloud.google.com/config-connector/docs/reference/overview
+```
+michael@cloudshell:~/kcc-oi/github/pubsec-declarative-toolkit/solutions (kcc-oi-629)$ kubectl get crds --selector cnrm.cloud.google.com/managed-by-kcc=true | grep folder
+folders.resourcemanager.cnrm.cloud.google.com  
+
+## Checking cnrm logs
+```
+kubectl logs cnrm-controller-manager-an2pybqaeabb4z3gjrpq-0 -n cnrm-system
+```
+
+## Browse services in the GKE object browser
+- https://console.cloud.google.com/kubernetes/object/browser
+<img width="1035" alt="Screenshot 2023-10-21 at 02 05 25" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/a7ab8259-4255-4287-b67a-834c6ec86720">
+
+<img width="1323" alt="Screenshot 2023-10-21 at 02 06 08" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/bfac2ea7-ecca-4340-9511-055d0bddad71">
+
+Matching IAM view
+
+<img width="1878" alt="Screenshot 2023-10-21 at 02 07 29" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/f7355f4c-0678-404a-82b1-b5c18d920299">
+
+
 # Links
