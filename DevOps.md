@@ -385,3 +385,4 @@ Matching IAM view
 
 
 # Links
+- get resource status https://cloud.google.com/config-connector/docs/how-to/monitoring-your-resources#listing_all_resources
