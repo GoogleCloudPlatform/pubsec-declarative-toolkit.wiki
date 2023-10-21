@@ -1,14 +1,23 @@
-# Quickstart
+# Landing Zone User Procedures
+How to install the KCC landing zone - both the cluster and the LZ packages.
+
 ## Install the KCC cluster and minimal set of Landing Zone packages
 - 0 overview https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/README.md#quickstart
 - 1 see kcc cluster install script in https://github.com/ssc-spc-ccoe-cei/gcp-tools/blob/main/scripts/bootstrap/setup-kcc.sh
 - 2 see landing zone install docs in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/README.md#2-create-your-landing-zone
 
+# Landing Zone Developer Procedures
+Developing for the KCC Landing Zone.
+Follow the original config controller docs...
+- https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#local-shell
+- https://cloud.google.com/anthos-config-management/docs/how-to/config-controller-setup
+## 
+## 
 
 ## Automation procedure
 see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/446
 
-# Scenarios
+### Scenarios
 - workflow 1 - shut down cluster only (create kcc cluster - create lz (render kpt lz packages) - delete kcc cluster - recreate cluster (automatically acquire gcp resources)
 - workflow 2 - shut down lz and cluster (create kcc cluster - create lz (render kpt lz packages) - delete lz packages - delete kcc cluster 
 
