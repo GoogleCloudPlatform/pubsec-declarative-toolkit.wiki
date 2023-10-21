@@ -1,6 +1,7 @@
 # Landing Zone Solutions
 - CFT https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/tree/master/config-connector/solutions
 - KCC https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions
+- Simple PubSub example to get familiar with https://cloud.google.com/config-connector/docs/how-to/getting-started
 # Landing Zone User Procedures
 How to install the KCC landing zone - both the cluster and the LZ packages.
 
