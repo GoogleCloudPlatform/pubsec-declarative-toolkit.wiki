@@ -274,4 +274,42 @@ gcloud organizations add-iam-policy-binding $ORG_ID --member=user:$USER_EMAIL --
 
 # Workflow Examples
 ## Developer Workflows
+# FAQ
+## Deployment: Determine kubernetes gcp service status
+If during deployment of a particular solution package you see that there are errors during kpt apply - check the pod status.
+Checking a pod in kubernetes is done using the **describe** command of **kubectl**.
+
+Get the service names.
+```
+# this assumes you are in a specific namespace
+kubens config-control
+
+kubectl get gcp
+NAME                                                                  AGE   READY   STATUS         STATUS AGE
+iamcustomrole.iam.cnrm.cloud.google.com/gke-firewall-admin            66d   True    UpToDate       66d
+iamcustomrole.iam.cnrm.cloud.google.com/hub-fortigatesdnreader-role   66d   False   UpdateFailed   66d
+
+```
+Take an offending service and describe it.  In the following case the org-id is not set.
+```
+kubectl describe iamcustomrole.iam.cnrm.cloud.google.com/hub-fortigatesdnreader-role
+Name:         hub-fortigatesdnreader-role
+Namespace:    config-control
+Labels:       <none>
+Annotations:  cnrm.cloud.google.com/blueprint: kpt-pkg-fn-live
+              cnrm.cloud.google.com/deletion-policy: abandon
+              cnrm.cloud.google.com/management-conflict-prevention-policy: none
+              cnrm.cloud.google.com/organization-id: 123456789012
+              cnrm.cloud.google.com/state-into-spec: merge
+              config.k8s.io/owning-inventory: abfad438df75719484ab97c58408cf033b706bf4-1692064998262569676
+              config.kubernetes.io/depends-on: resourcemanager.cnrm.cloud.google.com/namespaces/projects/Project/dmu-admin1-hub-kls
+              internal.kpt.dev/upstream-identifier: iam.cnrm.cloud.google.com|IAMCustomRole|config-control|hub-fortigatesdnreader-role
+API Version:  iam.cnrm.cloud.google.com/v1beta1
+Kind:         IAMCustomRole
+...
+Status:
+  Conditions:
+    Last Transition Time:  2023-08-15T02:26:01Z
+    Message:               Update call failed: error fetching live state: error reading underlying resource: summary: Error when reading or editing organizations/123456789012/roles/FortigateSdnViewer: googleapi: Error 403: You don't have permission to get the role at organizations/123456789012/roles/FortigateSdnViewer.
+```
 # Links
