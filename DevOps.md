@@ -20,7 +20,22 @@ Follow the original config controller docs...
 ## 
 
 ## Automation procedure
-see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/446
+- see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/446
+- create a HD bootstrap folder like ~/kcc
+- create a HD github folder like ~/kcc/github
+- clone the repo inside github/
+- create a HD kpt folder like ~/kcc/kpt
+- create a root gcp folder
+- create a bootstrap project - or use the script below but run the lz deploy as a 2nd run - to get the project number and id (until we write out setters.yaml)
+- fill out setters.yaml and save it in place in your repo
+- gcloud config set project <bootstrap_project>
+- in ~/kcc/github/pubsec-declarative-toolkit/solutions run the setup.sh script after editing vars.sh
+
+```
+michael@cloudshell:~/kcc-oi/kpt (kcc-oi-629)$ gcloud config set project kcc-oi
+Updated property [core/project].
+michael@cloudshell:~/kcc-oi/kpt (kcc-oi)$ cd ../github/pubsec-declarative-toolkit/solutions/
+```
 
 ### Scenarios
 - workflow 1 - shut down cluster only (create kcc cluster - create lz (render kpt lz packages) - delete kcc cluster - recreate cluster (automatically acquire gcp resources)
