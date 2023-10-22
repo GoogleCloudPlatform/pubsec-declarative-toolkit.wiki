@@ -440,7 +440,10 @@ kubectl logs cnrm-controller-manager-an2pybqaeabb4z3gjrpq-0 -n cnrm-system
 Sometimes some services high in the dependency block for example folder and project creation.
 Here is an example where a missing role on the GKE Yakima service account blocked iam access.
 The role is added to the automation script and/or manually added in IAM and the resources get fixed - however, to fix the dependencies - do another run of kpt
-
+```
+add
+gcloud projects add-iam-policy-binding "kcc-oi-3552" --member "serviceAccount:service-850340197245@gcp-sa-yakima.iam.gserviceaccount.com" --role "roles/serviceusage.serviceUsageConsumer" --project "kcc-oi-3552" --quiet
+```
 <img width="829" alt="Screenshot 2023-10-22 at 10 52 10" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/5a53a042-c53d-4cbe-b4af-16d88db3ffcd">
 
 ```
