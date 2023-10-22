@@ -17,10 +17,13 @@ How to install the KCC landing zone - both the cluster and the LZ packages.
 #### GKE object view
 <img width="1823" alt="Screenshot 2023-10-22 at 11 18 36" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/8af177ad-340e-4373-aba4-23828e575a30">
 
+<img width="1821" alt="Screenshot 2023-10-22 at 11 31 10" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/bff354d8-9bd4-4795-9f0a-001c2f4bdb4d">
+
 
 #### Networking
 
 #### IAM
+
 
 #### kubectl gcp view
 There are 5 namespaces we target in the larger set - in the config-control namespace
