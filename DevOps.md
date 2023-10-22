@@ -627,6 +627,7 @@ Matching IAM view
 <img width="1878" alt="Screenshot 2023-10-21 at 02 07 29" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/f7355f4c-0678-404a-82b1-b5c18d920299">
 
 ## Delete the landing zone
+- see https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
 - see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/593
 
 ## Delete the KCC GKE custer
@@ -642,3 +643,4 @@ Matching IAM view
 - Simple PubSub example to get familiar with https://cloud.google.com/config-connector/docs/how-to/getting-started
 - KPT reference https://kpt.dev/reference/schema/plan/
 - Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
+- https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
