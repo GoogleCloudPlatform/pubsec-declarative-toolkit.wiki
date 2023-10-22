@@ -489,6 +489,12 @@ Matching IAM view
 
 <img width="1878" alt="Screenshot 2023-10-21 at 02 07 29" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/f7355f4c-0678-404a-82b1-b5c18d920299">
 
+## Delete the landing zone
+- see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/593
+
+## Delete the KCC GKE custer
+- see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh446-hub/solutions/setup.sh
+
 ## kpt delete - reconcile fails
 - check dependencies not met in the deployment blocking the delete - in the GKE object view
 - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/587
