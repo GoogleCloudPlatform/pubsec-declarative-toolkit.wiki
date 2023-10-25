@@ -18,7 +18,8 @@
 - clone the repo inside github/
 - create a HD kpt folder like ~/kcc/kpt
 - create a root gcp folder
-- create a bootstrap project - or use the script below but run the lz deploy as a 2nd run - to get the project number and id (until we write out setters.yaml)
+- create a bootstrap project like kcc-kls (use your domain as a unique id for example kcc.landing.systems = kls)
+- we get the project number and id from the bootstrap project (for vars.sh to write out setters.yaml)
 - fill out setters.yaml and save it in place in your repo
 - gcloud config set project <bootstrap_project>
 - in ~/kcc/github/pubsec-declarative-toolkit/solutions run the setup.sh script after editing vars.sh
