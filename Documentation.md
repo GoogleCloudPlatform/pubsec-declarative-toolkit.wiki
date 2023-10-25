@@ -24,3 +24,8 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 - partner interconnect https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/298
 
 ## Security and Compliance
+
+## Automation
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps#landing-zone-install
+- in progress - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/gh446-hub/solutions
+
