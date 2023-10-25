@@ -6,14 +6,19 @@
 ## Landing Zone Package Dependencies
 
 These are the dependencies on the Landing Zone packages in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions.
-There are direct and indirect dependencies.  The following diagram is the direct dependences.
+There are direct/deploy-time and indirect/runtime dependencies (required/optional).  The following diagram is the direct dependences.
 For example the hub-env deployment needs the networking-sa service account defined in core-landing-zone.
+An example of a indirect optional package is the org-policies folder in any package - it is optional for development but recommended for production.
 
 ```mermaid
 graph LR;
     style LZV2 fill:#44f,stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
     %% mapped and documented
     project/hub-env-->core-landing-zone;
+    client-landing-zone;
+    client-setup;
+    gatekeeper-policies;
+
 ```
 [mermaid - diagrams as code](https://mermaid-js.github.io/mermaid/#/flowchart?id=graph)
 
