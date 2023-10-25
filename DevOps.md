@@ -4,6 +4,45 @@
 - Simple PubSub example to get familiar with https://cloud.google.com/config-connector/docs/how-to/getting-started
 - KPT reference https://kpt.dev/reference/schema/plan/
 - Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
+
+# Landing Zone Install
+
+## Fully Automated Landing Zone Install
+
+
+## Automation procedure
+- see a clean run of the landing zone install from a clean GCP organization in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/611 
+- see detailed procedures in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/446
+- create a HD bootstrap folder like ~/kcc
+- create a HD github folder like ~/kcc/github
+- clone the repo inside github/
+- create a HD kpt folder like ~/kcc/kpt
+- create a root gcp folder
+- create a bootstrap project - or use the script below but run the lz deploy as a 2nd run - to get the project number and id (until we write out setters.yaml)
+- fill out setters.yaml and save it in place in your repo
+- gcloud config set project <bootstrap_project>
+- in ~/kcc/github/pubsec-declarative-toolkit/solutions run the setup.sh script after editing vars.sh
+
+```
+michael@cloudshell:~/kcc-oi/kpt (kcc-oi-629)$ gcloud config set project kcc-oi
+Updated property [core/project].
+michael@cloudshell:~/kcc-oi/kpt (kcc-oi)$ cd ../github/pubsec-declarative-toolkit/solutions/
+```
+
+## Manual: Install the KCC cluster and minimal set of Landing Zone packages
+- 0 overview https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/README.md#quickstart
+- 1 see kcc cluster install script in https://github.com/ssc-spc-ccoe-cei/gcp-tools/tree/main/scripts/bootstrap via https://github.com/ssc-spc-ccoe-cei/gcp-tools/blob/main/scripts/bootstrap/setup-kcc.sh and parts of https://github.com/ssc-spc-ccoe-cei/gcp-tools/blob/main/scripts/bootstrap/configure-kcc-access.sh
+- 2 see landing zone install docs in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/README.md#2-create-your-landing-zone
+
+# Landing Zone Developer Procedures
+Developing for the KCC Landing Zone.
+Follow the original config controller docs...
+- https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#local-shell
+- https://cloud.google.com/anthos-config-management/docs/how-to/config-controller-setup
+## 
+
+Go to https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps#landing-zone-developer-procedures
+
 # Landing Zone User Procedures
 How to install the KCC landing zone - both the cluster and the LZ packages.
 
@@ -138,36 +177,6 @@ resourcemanagerpolicy.resourcemanager.cnrm.cloud.google.com/compute-require-shie
 
 ### core-landing-zone + hub-env
 
-
-## Install the KCC cluster and minimal set of Landing Zone packages
-- 0 overview https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/README.md#quickstart
-- 1 see kcc cluster install script in https://github.com/ssc-spc-ccoe-cei/gcp-tools/blob/main/scripts/bootstrap/setup-kcc.sh
-- 2 see landing zone install docs in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/README.md#2-create-your-landing-zone
-
-# Landing Zone Developer Procedures
-Developing for the KCC Landing Zone.
-Follow the original config controller docs...
-- https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#local-shell
-- https://cloud.google.com/anthos-config-management/docs/how-to/config-controller-setup
-## 
-
-## Automation procedure
-- see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/446
-- create a HD bootstrap folder like ~/kcc
-- create a HD github folder like ~/kcc/github
-- clone the repo inside github/
-- create a HD kpt folder like ~/kcc/kpt
-- create a root gcp folder
-- create a bootstrap project - or use the script below but run the lz deploy as a 2nd run - to get the project number and id (until we write out setters.yaml)
-- fill out setters.yaml and save it in place in your repo
-- gcloud config set project <bootstrap_project>
-- in ~/kcc/github/pubsec-declarative-toolkit/solutions run the setup.sh script after editing vars.sh
-
-```
-michael@cloudshell:~/kcc-oi/kpt (kcc-oi-629)$ gcloud config set project kcc-oi
-Updated property [core/project].
-michael@cloudshell:~/kcc-oi/kpt (kcc-oi)$ cd ../github/pubsec-declarative-toolkit/solutions/
-```
 
 ### Scenarios
 - workflow 1 - shut down cluster only (create kcc cluster - create lz (render kpt lz packages) - delete kcc cluster - recreate cluster (automatically acquire gcp resources)
