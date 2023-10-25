@@ -1,11 +1,5 @@
 # Documentation
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Documentation
-# Landing Zone Solutions
-- CFT https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/tree/master/config-connector/solutions
-- KCC https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions
-- Simple PubSub example to get familiar with https://cloud.google.com/config-connector/docs/how-to/getting-started
-- KPT reference https://kpt.dev/reference/schema/plan/
-- Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
 
 # Landing Zone Install
 
@@ -20,12 +14,15 @@ graph LR;
     style LZV2 fill:#44f,stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
     %% mapped and documented
     project/hub-env-->core-landing-zone;
-
-    
 ```
-
-
 [mermaid - diagrams as code](https://mermaid-js.github.io/mermaid/#/flowchart?id=graph)
+
+# Landing Zone Solutions
+- CFT https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/tree/master/config-connector/solutions
+- KCC https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions
+- Simple PubSub example to get familiar with https://cloud.google.com/config-connector/docs/how-to/getting-started
+- KPT reference https://kpt.dev/reference/schema/plan/
+- Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
 
 
 ## Fully Automated Landing Zone Install
