@@ -1,3 +1,4 @@
+**Board:** https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/labels/FinOps
 # core-landing-zone
 - contains the GKE cluster at $9-14/day
 - if VPC flow logs are on - look at an additional $8-15/day depending on when free tier/month kicks off for >.5 TB of storage
