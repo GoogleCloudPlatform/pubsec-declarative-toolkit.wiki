@@ -3,6 +3,8 @@
 
 # Landing Zone Install
 
+## Managed vs Unmanaged Landing Zones
+
 ## Landing Zone Package Dependencies
 
 These are the dependencies on the Landing Zone packages in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions.
