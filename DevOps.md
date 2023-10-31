@@ -493,7 +493,7 @@ michaelobrien@mbp7 magellan % cat /Users/michaelobrien/.config/gcloud/applicatio
 
 ```
 
-## ADD  service account impersonation
+## ADD service account impersonation
 https://cloud.google.com/docs/authentication/use-service-account-impersonation
 
 create service account
@@ -507,17 +507,12 @@ impersonate at the ADC level for SDKs
 michaelobrien@mbp7 magellan % SERVICE_ACCT_EMAIL=bigquery-ol-sa@bigquery-ol.iam.gserviceaccount.com                                                                                    
 michaelobrien@mbp7 magellan % gcloud auth application-default login --impersonate-service-account $SERVICE_ACCT_EMAIL
 Your browser has been opened to visit:
-
     https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=764086...hFvqqXKWzq8u4&code_challenge_method=S256
-
-
 Credentials saved to file: [/Users/michaelobrien/.config/gcloud/application_default_credentials.json]
 
 These credentials will be used by any library that requests Application Default Credentials (ADC).
 ```
 <img width="743" alt="Screenshot 2023-10-31 at 10 16 29" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/83a5e1cb-ddd8-4ffb-9557-e08f212aaa55">
-
-
 
 check before
 ```
@@ -535,7 +530,7 @@ uniform_bucket_level_access: true
 update_time: 2023-10-31T14:20:38+0000
 ```
 
-impersonate at the cli level
+### Impersonate at the cli level
 ```
 michaelobrien@mbp7 magellan % gcloud config set auth/impersonate_service_account $SERVICE_ACCT_EMAIL
 Updated property [auth/impersonate_service_account].
@@ -554,6 +549,44 @@ storage_url: gs://empty-bigquery-ol/
 uniform_bucket_level_access: true
 update_time: 2023-10-31T14:20:38+0000
 michaelobrien@mbp7 magellan % 
+```
+### Query bucket list using service account impersonation for a CURL REST call
+
+https://cloud.google.com/storage/docs/listing-buckets#rest-list-buckets
+
+```
+michaelobrien@mbp7 magellan % curl -X GET -H "Authorization: Bearer $ACCESS_TOKEN" "https://storage.googleapis.com/storage/v1/b?project=$GOOGLE_CLOUD_PROJECT"
+{
+  "kind": "storage#buckets",
+  "items": [
+    {
+      "kind": "storage#bucket",
+      "selfLink": "https://www.googleapis.com/storage/v1/b/empty-bigquery-ol",
+      "id": "empty-bigquery-ol",
+      "name": "empty-bigquery-ol",
+      "projectNumber": "951469276805",
+      "metageneration": "1",
+      "location": "NORTHAMERICA-NORTHEAST1",
+      "storageClass": "STANDARD",
+      "etag": "CAE=",
+      "timeCreated": "2023-10-31T14:20:38.638Z",
+      "updated": "2023-10-31T14:20:38.638Z",
+      "iamConfiguration": {
+        "bucketPolicyOnly": {
+          "enabled": true,
+          "lockedTime": "2024-01-29T14:20:38.638Z"
+        },
+        "uniformBucketLevelAccess": {
+          "enabled": true,
+          "lockedTime": "2024-01-29T14:20:38.638Z"
+        },
+        "publicAccessPrevention": "enforced"
+      },
+      "locationType": "region"
+    }
+  ]
+}
+
 ```
 
 ### Local to GCP API calls over private IPs in a PSC (Private Service Connect) Configuration
