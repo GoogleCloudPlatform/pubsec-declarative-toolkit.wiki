@@ -555,6 +555,7 @@ michaelobrien@mbp7 magellan %
 https://cloud.google.com/storage/docs/listing-buckets#rest-list-buckets
 
 ```
+michaelobrien@mbp7 magellan % ACCESS_TOKEN="$(gcloud auth application-default print-access-token)"
 michaelobrien@mbp7 magellan % curl -X GET -H "Authorization: Bearer $ACCESS_TOKEN" "https://storage.googleapis.com/storage/v1/b?project=$GOOGLE_CLOUD_PROJECT"
 {
   "kind": "storage#buckets",
