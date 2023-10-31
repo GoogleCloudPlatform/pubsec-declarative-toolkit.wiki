@@ -387,6 +387,15 @@ $ gcloud components update
 ```
 gcloud auth application-default login
 ```
+
+Credentials saved to file: [/Users/michaelobrien/.config/gcloud/application_default_credentials.json]
+
+michaelobrien@mbp7 magellan % gcloud config set project $GOOGLE_CLOUD_PROJECT
+WARNING: Your active project does not match the quota project in your local Application Default Credentials file. This might result in unexpected quota issues.
+
+To update your Application Default Credentials quota project, use the `gcloud auth application-default set-quota-project` command.
+Updated property [core/project].
+
 after we work with
 ```
 gcloud auth application-default print-access-token
@@ -399,8 +408,8 @@ create a default big query table - in this case one of my GPS data exports
 ```
 biometric:benchmark michaelobrien$ export GOOGLE_CLOUD_PROJECT=bigquery-ol
 
-biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN" \
->   "https://www.googleapis.com/bigquery/v2/projects/$GOOGLE_CLOUD_PROJECT/datasets"
+
+biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN" "https://www.googleapis.com/bigquery/v2/projects/$GOOGLE_CLOUD_PROJECT/datasets"
 {
   "kind": "bigquery#datasetList",
   "etag": "irRvAdMvQcDWywbnuMPyBg==",
