@@ -396,10 +396,17 @@ WARNING: Your active project does not match the quota project in your local Appl
 To update your Application Default Credentials quota project, use the `gcloud auth application-default set-quota-project` command.
 Updated property [core/project].
 
-after we work with
+after we work with the token from the previous auth request
+
 ```
-gcloud auth application-default print-access-token
-ACCESS_TOKEN="$(gcloud auth application-default print-access-token)"
+michaelobrien@mbp7 magellan % GOOGLE_APPLICATION_CREDENTIALS=~/.config/gcloud/application_default_credentials.json
+michaelobrien@mbp7 magellan % gcloud auth application-default print-access-token                                  
+ya29.c.c0AY_....2cyh62haq1k8-cmjb
+
+michaelobrien@mbp7 magellan % ACCESS_TOKEN="$(gcloud auth application-default print-access-token)"
+michaelobrien@mbp7 magellan % echo $ACCESS_TOKEN
+ya29.c.......8VYaYhr_c6ooqq6
+
 ```
 create a default big query table - in this case one of my GPS data exports
 [201611185_gps_distinct_rollerblad.csv](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/files/12587461/201611185_gps_distinct_rollerblad.csv)
