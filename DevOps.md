@@ -409,6 +409,10 @@ ya29.c.......8VYaYhr_c6ooqq6
 
 ```
 create a default big query table - in this case one of my GPS data exports
+
+Follow for bigquery dataset creation
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/494#issuecomment-1715822826
+using
 [201611185_gps_distinct_rollerblad.csv](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/files/12587461/201611185_gps_distinct_rollerblad.csv)
 <img width="1823" alt="Screenshot 2023-09-12 at 10 18 49" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/24a13d31-82e3-44df-b733-cd301a356216">
 
@@ -463,6 +467,8 @@ biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN"
 
 ### Google API calls using Service Account Impersonation 
 On a local system
+
+Create an empty GCS bucket on your project so we can query it.
 
 start
 https://cloud.google.com/docs/authentication/provide-credentials-adc#local-dev
