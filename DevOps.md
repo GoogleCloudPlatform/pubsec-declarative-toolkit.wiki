@@ -454,6 +454,100 @@ biometric:benchmark michaelobrien$ curl -H "Authorization: Bearer $ACCESS_TOKEN"
           "v": "-75.698209"
 ```
 
+### Google API calls using Service Account Impersonation 
+On a local system
+
+start
+https://cloud.google.com/docs/authentication/provide-credentials-adc#local-dev
+```
+michaelobrien@mbp7 magellan % export GOOGLE_CLOUD_PROJECT=bigquery-ol 
+michaelobrien@mbp7 magellan % gcloud config set project $GOOGLE_CLOUD_PROJECT 
+michaelobrien@mbp7 magellan % gcloud auth application-default login
+Your browser has been opened to visit:
+
+    https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=764086051850-6qr4p6gpi6hn506pt8ejuq83di341hur.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A8085%2F&scope=openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fsqlservice.login&state=2F1qPHOCSnylEphtdlusVqnCyRn3n1&access_type=offline&code_challenge=hcc2MVIAbZs0m2v99f3eArtCU1DUFx86CIsayULiA84&code_challenge_method=S256
+
+
+Credentials saved to file: [/Users/michaelobrien/.config/gcloud/application_default_credentials.json]
+
+These credentials will be used by any library that requests Application Default Credentials (ADC).
+
+Quota project "bigquery-ol" was added to ADC which can be used by Google client libraries for billing and quota. Note that some services may still bill the project owning the resource.
+
+
+michaelobrien@mbp7 magellan % cat /Users/michaelobrien/.config/gcloud/application_default_credentials.json                                                  
+{
+  "client_id": "76408605...pt8ejuq83di341hur.apps.googleusercontent.com",
+  "client_secret": "d-F....D0Ty",
+  "quota_project_id": "bigquery-ol",
+  "refresh_token": "1//0...pPG-yUrK12H2dYwxz....D7RJo0q0M0",
+  "type": "authorized_user"
+}%  
+
+```
+
+## ADD  service account impersonation
+https://cloud.google.com/docs/authentication/use-service-account-impersonation
+
+create service account
+https://console.cloud.google.com/iam-admin/serviceaccounts?project=bigquery-ol
+<img width="1007" alt="Screenshot 2023-10-31 at 10 15 14" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/2ad2ee30-9f70-4d4d-9748-076b922041c3">
+
+<img width="1082" alt="Screenshot 2023-10-31 at 10 15 54" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/9bb56b61-f8a4-4ac5-83a4-20c0dd1a2b1c">
+
+impersonate at the ADC level for SDKs
+```
+michaelobrien@mbp7 magellan % SERVICE_ACCT_EMAIL=bigquery-ol-sa@bigquery-ol.iam.gserviceaccount.com                                                                                    
+michaelobrien@mbp7 magellan % gcloud auth application-default login --impersonate-service-account $SERVICE_ACCT_EMAIL
+Your browser has been opened to visit:
+
+    https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=764086...hFvqqXKWzq8u4&code_challenge_method=S256
+
+
+Credentials saved to file: [/Users/michaelobrien/.config/gcloud/application_default_credentials.json]
+
+These credentials will be used by any library that requests Application Default Credentials (ADC).
+```
+<img width="743" alt="Screenshot 2023-10-31 at 10 16 29" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/83a5e1cb-ddd8-4ffb-9557-e08f212aaa55">
+
+
+
+check before
+```
+michaelobrien@mbp7 magellan % gcloud storage buckets list
+---
+creation_time: 2023-10-31T14:20:38+0000
+default_storage_class: STANDARD
+location: NORTHAMERICA-NORTHEAST1
+location_type: region
+metageneration: 1
+name: empty-bigquery-ol
+public_access_prevention: enforced
+storage_url: gs://empty-bigquery-ol/
+uniform_bucket_level_access: true
+update_time: 2023-10-31T14:20:38+0000
+```
+
+impersonate at the cli level
+```
+michaelobrien@mbp7 magellan % gcloud config set auth/impersonate_service_account $SERVICE_ACCT_EMAIL
+Updated property [auth/impersonate_service_account].
+michaelobrien@mbp7 magellan % gcloud storage buckets list                                           
+WARNING: This command is using service account impersonation. All API calls will be executed as [bigquery-ol-sa@bigquery-ol.iam.gserviceaccount.com].
+WARNING: This command is using service account impersonation. All API calls will be executed as [bigquery-ol-sa@bigquery-ol.iam.gserviceaccount.com].
+---
+creation_time: 2023-10-31T14:20:38+0000
+default_storage_class: STANDARD
+location: NORTHAMERICA-NORTHEAST1
+location_type: region
+metageneration: 1
+name: empty-bigquery-ol
+public_access_prevention: enforced
+storage_url: gs://empty-bigquery-ol/
+uniform_bucket_level_access: true
+update_time: 2023-10-31T14:20:38+0000
+michaelobrien@mbp7 magellan % 
+```
 
 ### Local to GCP API calls over private IPs in a PSC (Private Service Connect) Configuration
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/494#issuecomment-1715822826
