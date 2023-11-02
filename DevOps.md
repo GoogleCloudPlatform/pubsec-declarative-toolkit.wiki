@@ -832,3 +832,46 @@ Matching IAM view
 - KPT reference https://kpt.dev/reference/schema/plan/
 - Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
 - https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
+
+# CSP Landing Zones
+- https://cloud.google.com/architecture/landing-zones
+- https://cloud.google.com/docs/enterprise/setup-checklist
+- https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/implementation-options
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit
+- https://github.com/kubernetes/kubernetes
+- https://github.com/ssc-spc-ccoe-cei/gcp-tools
+- https://github.com/ssc-spc-ccoe-cei/gcp-documentation
+- https://github.com/GoogleCloudPlatform/anthos-config-management-samples
+- https://github.com/GoogleCloudPlatform/k8s-config-connector
+- https://github.com/GoogleCloudPlatform/magic-modules
+- https://github.com/ssc-spc-ccoe-cei/gcp-tier1-template
+- https://github.com/ssc-spc-ccoe-cei/gcp-tier2-template
+- https://github.com/GoogleCloudPlatform/blueprints
+- https://github.com/GoogleCloudPlatform/hpc-toolkit
+- https://github.com/GoogleCloudPlatform/rad-lab
+- https://github.com/GoogleCloudPlatform/cloud-sdk-docker
+- https://github.com/GoogleCloudPlatform/secure-image-pipeline
+- https://github.com/googleworkspace/workspace-guardrails-ps-ca
+- https://github.com/canada-ca/accelerators_accelerateurs-gcp
+- https://github.com/canada-ca/cloud-guardrails
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding
+- https://github.com/oracle-quickstart/oci-cis-landingzone-quickstart
+- https://github.com/Azure/CanadaPubSecALZ
+- https://github.com/Azure/devops-governance
+- https://github.com/microsoft/hydrate
+- https://github.com/terraform-google-modules/terraform-google-network
+- https://github.com/GoogleCloudPlatform/gcp-fedramp-quickstart
+- https://github.com/GoogleCloudPlatform/cloud-foundation-fabric
+- https://github.com/terraform-google-modules/terraform-example-foundation
+- https://github.com/terraform-google-modules/terraform-docs-samples
+- https://github.com/fortinet/fortigate-terraform-deploy
+- https://github.com/fortinetsolutions/terraform-modules
+- https://github.com/fortinet/fortigate-tutorial-gcp
+- https://github.com/GoogleCloudPlatform/professional-services
+- https://github.com/terraform-google-modules/terraform-google-bootstrap
+- https://github.com/aws-samples/aws-secure-environment-accelerator
+- https://github.com/awslabs/landing-zone-accelerator-on-aws
+- https://github.com/aws-controllers-k8s/community
+- https://github.com/cisagov/crossfeed
+- https://github.com/google/osv.dev
+
