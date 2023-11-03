@@ -102,9 +102,23 @@ The projects-sa SA needs to have BAU (Billing Account User) enabled
 Print remaining quotas by using
 ```
 gcloud compute regions describe us-central1 --format=json | jq --raw-output ".quotas[]  | .metric , (.limit-.usage|tostring) "
+
+....
+NVIDIA_L4_GPUS
+1
+PREEMPTIBLE_NVIDIA_L4_GPUS
+1
+COMMITTED_NVIDIA_L4_GPUS
+1
+
+
 or
 gcloud compute regions describe us-central1 --format=json | jq --raw-output ".quotas[] | select (.metric==\"COMMITTED_NVIDIA_L4_GPUS\") | .metric , (.limit-.usage|tostring) " 
+
+COMMITTED_NVIDIA_L4_GPUS
+1
 ```
+reference: https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/590
 
 #### kubectl gcp view
 There are 5 namespaces we target in the larger set - in the config-control namespace
