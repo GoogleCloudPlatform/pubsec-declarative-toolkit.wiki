@@ -89,6 +89,22 @@ How to install the KCC landing zone - both the cluster and the LZ packages.
 
 #### IAM
 
+#### Billing
+The projects-sa SA needs to have BAU (Billing Account User) enabled
+
+<img width="1638" alt="Screenshot 2023-11-03 at 11 48 59 AM" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/94715080/0eafc68e-9938-4f09-9009-4e49c75a5b8d">
+
+```
+[iampolicymember.iam.cnrm.cloud.google.com/projects-sa-billinguser-permissions](http://iampolicymember.iam.cnrm.cloud.google.com/projects-sa-billinguser-permissions)
+```
+
+#### Quota
+Print remaining quotas by using
+```
+gcloud compute regions describe us-central1 --format=json | jq --raw-output ".quotas[]  | .metric , (.limit-.usage|tostring) "
+or
+gcloud compute regions describe us-central1 --format=json | jq --raw-output ".quotas[] | select (.metric==\"COMMITTED_NVIDIA_L4_GPUS\") | .metric , (.limit-.usage|tostring) " 
+```
 
 #### kubectl gcp view
 There are 5 namespaces we target in the larger set - in the config-control namespace
