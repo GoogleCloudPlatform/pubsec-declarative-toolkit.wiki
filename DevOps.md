@@ -863,6 +863,18 @@ Matching IAM view
 - Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
 - https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
 
+
+# Reference Architecture
+## GCP Google Cloud Functions V2 https endpoint
+
+
+- Use the following GCP Google Cloud Functions V2 https endpoint (org: oldev - proj: dev/eventstream-dev
+- list parameter is input into a random selector
+
+https://northamerica-northeast1-eventstream-dev.cloudfunctions.net/random2?list=first,second,third,forth
+```
+{key: 1, value: second}
+```
 # CSP Landing Zones
 - https://cloud.google.com/architecture/landing-zones
 - https://cloud.google.com/docs/enterprise/setup-checklist
