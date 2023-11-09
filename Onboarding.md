@@ -79,7 +79,8 @@ The process will take around 1 hour - you may get asked for verification of your
 
 
 # Billing
-from https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/docs/google-cloud-onboarding.md#billing
+- from https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/docs/google-cloud-onboarding.md#billing
+- discussion https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/659
 
 ## Billing Export
 - see [https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/292](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/292)
