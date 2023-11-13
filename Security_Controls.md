@@ -2,8 +2,6 @@
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/560
 
 
-https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/560
-
 ## 20231027
 Check removed files
 ```
