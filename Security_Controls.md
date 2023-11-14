@@ -1,5 +1,243 @@
 # Controls
 
+
+## Controls Coverage
+Use the new "All Products" page for a list of Google Cloud Services https://console.cloud.google.com/products
+
+
+
+```mermaid
+graph LR;
+    style GCP fill:#44f,stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
+    %% mapped and documented
+
+    PBMM-->AU-1;
+    PBMM-->AU-2;
+    PBMM-->AU-3;
+    PBMM-->AU-4;
+    PBMM-->AU-4.1;
+    PBMM-->AU-6;
+    PBMM-->AU-8;
+    PBMM-->AU-12;
+    PBMM-->CM-1;
+    PBMM-->CM-2;
+    PBMM-->CM-3;
+    PBMM-->CM-5;
+    PBMM-->CM-6;
+    PBMM-->CM-7;
+    PBMM-->CM-7.5;
+    PBMM-->CM-8;
+    PBMM-->CM-9;
+    PBMM-->CP-1;
+    PBMM-->IR-1;
+    PBMM-->IR-9;
+    PBMM-->MA-1;
+    PBMM-->MA-3.3;
+    PBMM-->MP-2;
+    PBMM-->PE-3;
+    PBMM-->PE-19;
+    PBMM-->RA-1;
+    PBMM-->RA-2;
+    PBMM-->RA-3;
+    % subset edit point above
+
+    
+    %% mapped but not yet documented
+    unmapped-->AC-2.1/5/6.5/6.10/7/19;
+    unmapped-->AU-3.2/4/9.4;
+    unmapped-->CM-3/4/5/8;
+    unmapped-->CP-7;
+    unmapped-->IA-4/5.1/5.7/5.13/6/8;
+    unmapped-->SA-22;
+    unmapped-->SC-5/7.7/8/8.1/12/17;
+    
+    %% control to sub-service
+    AC-2-->bucket-not-public;
+    AC-2-->enforce-public-access-prevention;
+    AC-2-->restrict-public-IP-access-sql;
+    AC-2-->Roles;
+    AC-2-->Identity-Federation;
+    AC-3-->Roles;
+    AC-4-->IDS;
+    AC-4-->VFW;
+    AC-4-->Asset-Inventory;
+    AC-6-->Roles;
+    AC-12-->Pre-Signed-URLs;
+    AC-17.1-->IAP;
+    AC-20.3-->BeyondCorp-CAA;
+    AU-2-->Monitoring;
+    AU-2-->Identity;
+    AU-2-->Password-Policies;
+    AU-2-->Audit-and-Investigation;
+    AU-2-->Apps-Reports-Accounts;
+    AU-2-->Alert-Policy;
+    AU-2-->Logs-Explorer;
+    AU-2-->Logs-Router;
+    AU-2-->bucket-not-public;
+    AU-2-->bucket-protection-retention-1-sec;
+    AU-3-->Monitoring;
+    AU-3-->Alert-Policy;
+    AU-3-->Logs-Explorer;
+    AU-3-->Logs-Router;
+    AU-6-->bucket-protection-retention-1-sec;
+    AU-6-->Monitoring;
+    AU-6-->Alert-Policy;
+    AU-6-->Logs-Explorer;
+    AU-6-->Logs-Router;
+    AU-13-->DLP;
+    AU-13-->bucket-not-public;
+    AU-13-->Monitoring;
+    AU-13-->Alert-Policy;
+    AU-13-->Logs-Explorer;
+    AU-13-->Logs-Router;
+    AU-8-->Event-Logging;
+    
+    %% post-Terraform
+    post-TF-console-->SC-7-->Location-Restriction;
+    
+    %% requires Traffic Generation app
+    AU-12== traffic gen ==>VPC-Flow-Logs;
+    AU-12== traffic gen ==>SCC-Findings;
+    AU-12-->SCC-Compliance;
+    
+    AU-9-->Non-Public-->Cloud-Storage;
+    AU-9-->Protection-Retention-->Cloud-Storage;
+    AT-3-->Certification-Training;
+    CA-3-->IAP;
+    CA-3-->Cloud-Deploy;
+    CA-3-->Deployment-Manager;
+    CA-3-->Private-Access;
+    CM-2-->Marketplace-Role-restriction;
+    IA-2-->Identity-Federation;
+    IA-2-->IAP;
+    IA-2.1-->Roles;
+    IA-2.1-->Identity-Federation;
+    IA-2.2-->Identity-Federation;
+    IA-2.1-->IAP;
+    IA-2.1-->Roles;
+    IA-2.2-->Roles;
+    IA-5-->IAP;
+    IA-5-->Roles;
+    IA-5-->2FA;
+    IR-6-->Alert-Policy;
+    IR-6-->Logs-Explorer;
+    IR-6-->Logs-Router;
+    IR-6-->bucket-not-public;
+    IR-6-->bucket-protection-retention-1-sec
+    MP-2-->DLP;
+    MP-2-->Data-Center-Security;
+    PE-3-->Data-Center-Security;
+    PE-19-->Data-Center-Security;
+    
+    
+    RA-5-->SCC-Vulnerabilities;
+    RA-5-->Vulnerability-Scanning;
+    SA-4-->SCC-Vulnerabilities;
+    SA-4-->Vulnerability-Scanning;
+    SA-8-->Encryption-at-rest;
+    SA-8-->Encryption-in-transit;
+    SC-7-->Resource-Location-Restriction;
+    SC-7== traffic gen ==>VPC-Firewall-Logs;
+    SC-7-->IDS;
+    SC-7== traffic gen ==>VPC-Firewall-Rules;
+    SC-7.3== traffic gen ==>VPC-Firewall-Logs;
+    SC-7.5== traffic gen ==>VPC-Firewall-Logs;
+    
+    SC-8-->Encryption-at-rest;
+    SC-8-->Encryption-in-transit;
+    SC-13-->Encryption-at-rest;
+    SC-13-->Encryption-in-transit;
+    SC-13-->bucket-not-public;
+    SC-13-->bucket-protection-retention-1-sec
+    SC-26-->SCC-Container-Threat-Detection;
+    SC-26-->Armor;
+    SC-28.1-->Encryption-at-rest;
+    SC-28-->Encryption-at-rest;
+    SC-101-->Data-Center-Security;
+    SI-2-->Armor;
+    SI-3-->Vulnerability-Scanning;
+    SI-3-->SCC-Vulnerabilities;
+    SI-4== traffic gen ==>Compute-VM;
+    SI-4-->Armor;
+    SI-4-->VM-logging-agent-logs;
+    
+    %% sub-service to service
+    
+
+    
+    2FA-->Identity;
+    Alert-Policy-->Cloud-Logging;
+    Apps-Reports-Accounts-->Reporting;
+    Reporting-->Identity;
+    Asset-Inventory-->IAM;
+    Armor-->Network-Security;
+    Audit-and-Investigation-->Identity;
+    bucket-not-public-->Org-Policies;
+    bucket-protection-retention-1-sec-->Org-Policies;
+    enforce-public-access-prevention-->Org-Policies;
+    restrict-public-IP-access-sql-->Org-Policies;
+    BeyondCorp-CAA-->Security;
+    Certification-Training-->Training;
+    Cloud-Identity-->Google-Admin;
+    Compute-VM-->Cloud-Logging;
+    Data-Center-Security-->Security;
+    Cloud-Deploy-->GCP;
+    Deployment-Manager-->GCP;
+    DLP-->Security;
+    Encryption-in-transit-->Security;
+    Encryption-at-rest-->Security;
+    Event-Logging-->Cloud-Operations-Suite;
+    IAP-->Security;
+    Identity-Federation-->IAM;
+    IDS-->Network-Security;
+    Location-Restriction-->Org-Policies;
+    Logs-Explorer-->Cloud-Logging;
+    Logs-Router-->Cloud-Logging;
+    Marketplace-Role-restriction-->Marketplace
+    MFA-->Cloud-Identity;
+    Monitoring-->GCP;
+    Org-Policies-->IAM;
+    Password-Policies-->Identity;
+    Pre-Signed-URLs-->Cloud-Storage;
+    Private-Access-->VPC-Networks;
+    Resource-Location-Restriction-->Org-Policies;
+    Roles-->IAM;
+    SCC-Findings-->SCC;
+    SCC-Compliance-->SCC;
+    SCC-Container-Threat-Detection-->SCC;
+    SCC-Vulnerabilities-->SCC;
+    VM-logging-agent-logs-->Cloud-Logging;
+    VFW-->VPC-Networks;
+    VPC-Flow-Logs-->VPC-Networks;
+    VPC-Firewall-Rules-->VPC-Networks;
+    VPC-Firewall-Logs-->VPC-Networks;
+    Vulnerability-Scanning-->Artifact-Registry;
+    
+    
+    %% service to gcp
+    Artifact-Registry-->GCP;
+    Cloud-Operations-Suite-->GCP;
+    Cloud-Logging-->GCP;
+    Cloud-Storage-->GCP;
+
+    Identity-->Admin;
+    IAM-->GCP;
+    Marketplace-->GCP;
+    Network-Security-->GCP;
+    SCC-->GCP;
+    Security-->GCP;
+    Training-->GCP;
+    VPC-Networks-->GCP{GCP};
+
+   %%PBHH
+    PBHH-->AU-3.2
+    PBHH-->IA-2.2
+    
+```
+
+[mermaid - diagrams as code](https://mermaid-js.github.io/mermaid/#/flowchart?id=graph)
+
+
 ## Security Controls List
 Rev: 20231114
 
