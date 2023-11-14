@@ -2,8 +2,33 @@
 
 
 ## Controls Coverage
+
+- TODO: add P1 and optionally P2 controls - 
 Use the new "All Products" page for a list of Google Cloud Services https://console.cloud.google.com/products
 
+### P1 Controls
+```
+140 P1
+24 AC-1/2/3/3.7/3.9/3.10/4/4.4/4.12/4.13/4.14/4.15/5/6/6.5/7/8/17/18/18.5/19/19.4/19.100/22
+4 AT-1/2/2.2 3
+8 AU-1/2/3/4/4.1/6/8/12
+8 CA-1 / 2.1 /3/3.2 3.3/3.4/6 7.1 
+10 CM-1 2 2.7 3 5 6 7 7.5 8 9 
+2 CP-1 9
+8 IA-1 2 2.1 3 4 5 5.1 6
+2 IR-1 9
+3 MA-1 3.2 5.2
+9 MP-1 2 3 4 5 5.3 8 8.3 8.4
+15 PE-1 2 2.3 2.100 3 4 6 6.2 6.3 6.4 8 16 18 18.1 20
+7 PL-1 2 4 7 8 8.1 8.2
+9 PS-1 3 3.1 3.2 4 5 6 6.2 7
+3 RA-1 2 3
+5 SA-1 4.2 4.6 4.7 9
+17 SC-1 2 5 7 7.3 7.5 7.9 7.14 8 12.2 12.3 18 23 24 28 43 101
+6 SI-1 2 3 4 5 8
+```
+- 140 P1 list in italic referenced in https://cyber.gc.ca/sites/default/files/cyber/publications/Annex%20B%20CCCS%20MEDIUM%20Cloud%20Profile%20Recommendations.xlsx replaces older 2021 https://cyber.gc.ca/sites/default/files/cyber/publications/itsg33-ann4a-1-eng.pdf (replaces moved https://cyber.gc.ca/sites/default/files/publications/itsg33-ann4a-1-eng.pdf)
+- See P1 list italic diff of 77 in https://cyber.gc.ca/sites/default/files/cyber/publications/itsg33-ann4a-1-eng.pdf
 
 
 ```mermaid
