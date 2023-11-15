@@ -329,4 +329,6 @@ Example visuals for extract and/or live compliance dashboard
   - detailed ITSG-33 (2014) https://cyber.gc.ca/en/guidance/annex-2-information-system-security-risk-management-activities-itsg-33
   - summary ITSG-33 https://cyber.gc.ca/en/guidance/annex-4-identification-control-elements-security-controls-itsg-41
   - AU-2 AU-3 AU-4 AU-5 AU-16 via cloud logging fedramp compliance https://cloud.google.com/blog/products/identity-security/5-must-know-security-and-compliance-features-in-cloud-logging
+  - COM https://ssc-clouddocs.canada.ca/s/com?language=en_US
+  - https://cloud-services-infonuagiques.canada.ca/
 
