@@ -14,6 +14,6 @@ See Issue ID tracking:  https://github.com/GoogleCloudPlatform/pubsec-declarativ
 - Try to test the PR on a running landing zone and optionally for specific cases on a new landing zone optionally in a clean GCP organization
 - For script changes both in the sh/bash scripts and snippets of scripts in readme.md files - fully test out the script to avoid runtime/syntax errors
 - Optionally post some evidence of script execution and LZ deployment (we are still pending a full pipeline CD deployment)
-- Add links to other PRs' Issue ids in the text and header like "#568 - description" above in PR 636
+- Add commit links to other PRs' and issues.  Issue ids in the text and header like "#568 - description" above in PR 636 via the commits in the PRs
 ### Linting
 - The strict linting is a bit of an issue - you can add the same actions to your fork if required but usually I just fix them during the PR. I find keeping the PR as a draft until you have resolved all LINT rules can be better - then when you flip your PR it is ready to be reviewed/merged
