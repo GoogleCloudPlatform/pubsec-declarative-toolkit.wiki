@@ -8,6 +8,36 @@
 Use the new "All Products" page for a list of Google Cloud Services https://console.cloud.google.com/products
 
 ### Controls to Code Mappings
+(From generated source)
+- **https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/securitycontrols.md**
+- **https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-project-setup/securitycontrols.md**
+- **https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-setup/securitycontrols.md**
+- **https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/core-landing-zone/securitycontrols.md**
+- solutions/experimentation/client-landing-zone
+- solutions/experimentation/admin-folder
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/experimentation/client-project/securitycontrols.md
+- solutions/experimentation/core-landing-zone
+- solutions/gatekeeper-policies (missing)
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/configconnector/gke-admin-proxy/securitycontrols.md
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/configconnector/gke-cluster-autopilot/securitycontrols.md
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/configconnector/gke-defaults/securitycontrols.md
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/configconnector/gke-setup/securitycontrols.md
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/configconnector/gke-workload-identity/securitycontrols.md
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/kubernetes/cluster-defaults/securitycontrols.md
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/kubernetes/namespace-defaults/securitycontrols.md
+- solutions/guardrails-policies (missing)
+- solutions/guardrails
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/ids/securitycontrols.md
+- solutions/kcc-namespaces (ok - kcc platform)
+- solutions/legacy (skip)
+- **https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/project/hub-env/securitycontrols.md**
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/project/project-experimentation/securitycontrols.md
+- https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/project/spoke-unclass-env/securitycontrols.md
+- solutions/vertexai/ai-experimentation (ok)
+
+(From yaml comments)
+
+(From KRM tagging)
 ### Controls to GCP Services Mappings
 
 
