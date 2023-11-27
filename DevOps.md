@@ -854,6 +854,15 @@ Matching IAM view
 - see https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
 - see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/593
 
+- Keep the deletions split out by namespace for now
+```
+  kubectl delete gcp -n projects --all
+  kubectl delete gcp -n networking --all
+  kubectl delete gcp -n hierarchy --all
+  kubectl delete gcp -n policies --all
+  kubectl delete gcp -n logging --all
+```
+
 ## Delete the KCC GKE custer
 - see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh446-hub/solutions/setup.sh
 
