@@ -14,9 +14,16 @@ Use the new "All Products" page for a list of Google Cloud Services https://cons
 `Category + count` | `Controls subset P1=bold` | `Inherited Controls` | `Guardrails Additional + `
  --- | --- | --- | ---
 AC | **AC-2** AC-2(2) AC-2(3) AC-2(4) AC-2(10) AC-3 AC-3(4) AC-3(7) AC-3(9) AC-4 AC-4(21) AC-6(10) AC-7 AC-8 AC-9 AC-10 AC-11 AC-11(1) AC-12 AC-16(2) AC-16(4) AC-16(5) AC-17(1) AC-17(2) AC-17(3) AC-17(100) AC-18(1) |  |  
-AC | AU-3 AU-3(1) AU-4(1) AU-5 AU-6(4) AU-7 AU-7(1) AU-7(2) AU-8 AU-8(1) AU-9 AU-9(2) AU-12 AU-12(1) AU-12(2) |  | 
-
-
+AU | AU-3 AU-3(1) AU-4(1) AU-5 AU-6(4) AU-7 AU-7(1) AU-7(2) AU-8 AU-8(1) AU-9 AU-9(2) AU-12 AU-12(1) AU-12(2) |  | 
+CA |  |  | 
+CM |  |  | 
+CP |  |  | 
+IA |  |  | 
+MA |  |  | 
+MP |  |  | 
+RA |  |  | 
+SC |  |  | 
+SI |  |  | 
 ### Secondary Reference - Security Controls List
 - 31 (15 guardrails) + 10 + 25 = 66 (guardrails subset = 48)
 
