@@ -15,5 +15,8 @@ See Issue ID tracking:  https://github.com/GoogleCloudPlatform/pubsec-declarativ
 - For script changes both in the sh/bash scripts and snippets of scripts in readme.md files - fully test out the script to avoid runtime/syntax errors
 - Optionally post some evidence of script execution and LZ deployment (we are still pending a full pipeline CD deployment)
 - Add commit links to other PRs' and issues.  Issue ids in the text and header like "#568 - description" above in PR 636 via the commits in the PRs
+<img width="1423" alt="Screenshot 2023-11-27 at 2 58 19 PM" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/94715080/24aba79e-6964-4f8d-8b79-cdbb36783490">
+
+
 ### Linting
 - The strict linting is a bit of an issue - you can add the same actions to your fork if required but usually I just fix them during the PR. I find keeping the PR as a draft until you have resolved all LINT rules can be better - then when you flip your PR it is ready to be reviewed/merged
