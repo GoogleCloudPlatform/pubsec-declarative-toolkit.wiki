@@ -1,6 +1,7 @@
 See Issue ID tracking:  https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/716
 
 # Contributor Onboarding Agreement 
+- Note: 20231125 - _this is a collaborative creation of the COA with the entire PDT team - being edited on the fly for the remainder of 2023_
 - TBD - procedures for repo contributors to follow when working with the public repository code
 - TBD - legal review for Day 2 support text
 
