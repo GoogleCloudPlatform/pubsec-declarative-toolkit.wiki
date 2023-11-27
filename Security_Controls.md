@@ -13,8 +13,8 @@ Use the new "All Products" page for a list of Google Cloud Services https://cons
 ### Recommended Security Controls List
 `Category + count` | `Controls subset P1=**bold** P2=_italic_` | `Inherited Controls` | `Guardrails Additional + `
  --- | --- | --- | ---
-AC 28 | **AC-2** AC-2(2) AC-2(3) AC-2(4) AC-2(10) AC-3 AC-3(4) AC-3(7) AC-3(9) AC-4 AC-4(21) AC-6(10) _AC-7_ **AC-8** AC-9 AC-9(3) AC-10 AC-11 AC-11(1) AC-12 AC-16(2) AC-16(4) AC-16(5) AC-17(1) AC-17(2) AC-17(3) AC-17(100) AC-18(1) |  |  
-AU 16 | **AU-3** AU-3(1) AU-4(1) AU-5 AU-5(1) AU-6(4) AU-7 AU-7(1) AU-7(2) **AU-8** AU-8(1) **AU-9** AU-9(2) **AU-12** AU-12(1) AU-12(2) |  | 
+AC 28 P1= P2= | **AC-2** _AC-2(2)_ _AC-2(3)_ _AC-2(4)_ AC-2(10) **AC-3** _AC-3(4)_ **AC-3(7)** **AC-3(9)** **AC-4** AC-4(21) AC-6(10) *AC-7* **AC-8** _AC-9_ _AC-9(3)_ _AC-10_ _AC-11_ _AC-11(1)_ AC-12 _AC-16(2)_ _AC-16(4)_ _AC-16(5)_ _AC-17(1)_ _AC-17(2)_ _AC-17(3)_ _AC-17(100)_ _AC-18(1)_ |  |  
+AU 16 | **AU-3** _AU-3(1)_ **AU-4(1)** _AU-5_ _AU-5(1)_ AU-6(4) AU-7 AU-7(1) AU-7(2) **AU-8** AU-8(1) **AU-9** AU-9(2) **AU-12** AU-12(1) AU-12(2) |  | 
 CA 1 | CA-9(1) |  | 
 CM 3 | CM-5(1) CM-11(1) CM-11(2) |  | 
 CP 1 | CP-11 |  | 
@@ -28,7 +28,7 @@ SI 12 | SI-3(2) SI-3(4) SI-3(7) SI-4(4) SI-4(5) SI-4(7) SI-7(1) SI-8(2) SI-8(2) 
 #### Controls Summary
 - refer to https://www.cyber.gc.ca/sites/default/files/cyber/publications/itsg33-ann4a-1-eng.pdf
 - 108 Controls
-- 2+7+5+4 = 18 P1
+- 7+8+5+4 = 24 P1
 - 1 P2
 
 ### Secondary Reference - Security Controls List
