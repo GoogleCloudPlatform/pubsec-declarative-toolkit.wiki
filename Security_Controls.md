@@ -33,7 +33,7 @@ SI 11 P2=8 P3=3 | _SI-3(2)_ _SI-3(4)_ _SI-3(7)_(P3) _SI-4(4)_ _SI-4(5)_ _SI-4(7)
 - P2 = 61
 - P3 = 11 = CA-9(1) CM-11(2) CP-11 MA-6 SC-10 SC-13 SC-15 SC-22 SI-3(7) SI-10 SI-11
 - Uncategorized = 13
-- secondary reference (hyperlinked) = 
+- secondary reference (hyperlinked) = 8
 
 ### Secondary Reference - Security Controls List
 - 31 (15 guardrails) + 10 + 25 = 66 (guardrails subset = 48)
