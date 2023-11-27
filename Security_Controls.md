@@ -18,6 +18,8 @@ Use the new "All Products" page for a list of Google Cloud Services https://cons
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/experimentation/client-project/securitycontrols.md
 - solutions/experimentation/core-landing-zone
 - solutions/gatekeeper-policies (missing)
+- - SI-10, SC-28, AC-3(9) in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gatekeeper-policies/guardrails/05-data-location/template.yaml#L18
+- - CM-5(1) https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gatekeeper-policies/guardrails/12-cloud-market-place/constraint.yaml#L17
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/configconnector/gke-admin-proxy/securitycontrols.md
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/configconnector/gke-cluster-autopilot/securitycontrols.md
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/gke/configconnector/gke-defaults/securitycontrols.md
