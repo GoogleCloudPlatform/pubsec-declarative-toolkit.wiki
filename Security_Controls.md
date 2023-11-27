@@ -15,9 +15,9 @@ Use the new "All Products" page for a list of Google Cloud Services https://cons
 `Category + count` | `Controls subset P1=**bold** P2=_italic_` | `Inherited Controls` | `Guardrails Additional + `
  --- | --- | --- | ---
 AC 28 P1=7 P2=17 | **AC-2** _AC-2(2)_ _AC-2(3)_ _AC-2(4)_ AC-2(10) **AC-3** _AC-3(4)_ **AC-3(7)** **AC-3(9)** **AC-4** AC-4(21) AC-6(10) **AC-7** **AC-8** _AC-9_ _AC-9(3)_ _AC-10_ _AC-11_ _AC-11(1)_ AC-12 _AC-16(2)_ _AC-16(4)_ _AC-16(5)_ _AC-17(1)_ _AC-17(2)_ _AC-17(3)_ _AC-17(100)_ _AC-18(1)_ |  |  
-AU 16 P1=3 P2=13| **AU-3** _AU-3(1)_ **AU-4(1)** _AU-5_ _AU-5(1)_ _AU-6(4)_ _AU-7_ _AU-7(1)_ _AU-7(2)_ **AU-8** _AU-8(1)_  (_AU-9_ P1?) _AU-9(2)_ (_AU-12_ P1?) _AU-12(1)_ _AU-12(2)_ |  | 
+AU 16 P1=3 P2=13 | **AU-3** _AU-3(1)_ **AU-4(1)** _AU-5_ _AU-5(1)_ _AU-6(4)_ _AU-7_ _AU-7(1)_ _AU-7(2)_ **AU-8** _AU-8(1)_  (_AU-9_ P1?) _AU-9(2)_ (_AU-12_ P1?) _AU-12(1)_ _AU-12(2)_ |  | 
 CA 1 P3=1 | _CA-9(1)_(P3) |  | 
-CM 3 P2=2 P3=1| _CM-5(1)_ _CM-11(1)_ _CM-11(2)_(P3) |  | 
+CM 3 P2=2 P3=1 | _CM-5(1)_ _CM-11(1)_ _CM-11(2)_(P3) |  | 
 CP 1 P3=1 | _CP-11_(P3) |  | 
 IA 16 P1=5 P2=8 | **IA-2** **IA-2(1)** IA-2(3) IA-2(6) _IA-2(8)_ _IA-2(9)_ _IA-2(11)_ **IA-3** _IA-3(1)_ **IA-5(1)** _IA-5(2)_ IA-5(11) _IA-5(13)_ (from P1) **IA-6** _IA-7_ _IA-8_ (from P1) |  | 
 MA 1 P3=1 | _MA-4(6)_(P3) |  | 
@@ -29,10 +29,10 @@ SI 11 P2=8 P3=3 | _SI-3(2)_ _SI-3(4)_ _SI-3(7)_(P3) _SI-4(4)_ _SI-4(5)_ _SI-4(7)
 #### Controls Summary
 - refer to https://www.cyber.gc.ca/sites/default/files/cyber/publications/itsg33-ann4a-1-eng.pdf
 - 107 Controls
-- P1 = 
-- P2 = 
+- P1 = 22
+- P2 = 61
 - P3 = 11 = CA-9(1) CM-11(2) CP-11 MA-6 SC-10 SC-13 SC-15 SC-22 SI-3(7) SI-10 SI-11
-- Uncategorized = 
+- Uncategorized = 13
 
 ### Secondary Reference - Security Controls List
 - 31 (15 guardrails) + 10 + 25 = 66 (guardrails subset = 48)
