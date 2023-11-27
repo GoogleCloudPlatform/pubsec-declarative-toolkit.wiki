@@ -13,17 +13,22 @@ Use the new "All Products" page for a list of Google Cloud Services https://cons
 ### Recommended Security Controls List
 `Category + count` | `Controls subset P1=bold` | `Inherited Controls` | `Guardrails Additional + `
  --- | --- | --- | ---
-AC | **AC-2** AC-2(2) AC-2(3) AC-2(4) AC-2(10) AC-3 AC-3(4) AC-3(7) AC-3(9) AC-4 AC-4(21) AC-6(10) AC-7 AC-8 AC-9 AC-10 AC-11 AC-11(1) AC-12 AC-16(2) AC-16(4) AC-16(5) AC-17(1) AC-17(2) AC-17(3) AC-17(100) AC-18(1) |  |  
-AU | AU-3 AU-3(1) AU-4(1) AU-5 AU-6(4) AU-7 AU-7(1) AU-7(2) AU-8 AU-8(1) AU-9 AU-9(2) AU-12 AU-12(1) AU-12(2) |  | 
-CA |  |  | 
-CM |  |  | 
-CP |  |  | 
-IA |  |  | 
-MA |  |  | 
-MP |  |  | 
-RA |  |  | 
-SC |  |  | 
-SI |  |  | 
+AC 28 | **AC-2** AC-2(2) AC-2(3) AC-2(4) AC-2(10) AC-3 AC-3(4) AC-3(7) AC-3(9) AC-4 AC-4(21) AC-6(10) AC-7 AC-8 AC-9 AC-9(3) AC-10 AC-11 AC-11(1) AC-12 AC-16(2) AC-16(4) AC-16(5) AC-17(1) AC-17(2) AC-17(3) AC-17(100) AC-18(1) |  |  
+AU 16 | AU-3 AU-3(1) AU-4(1) AU-5 AU-5(1) AU-6(4) AU-7 AU-7(1) AU-7(2) AU-8 AU-8(1) AU-9 AU-9(2) AU-12 AU-12(1) AU-12(2) |  | 
+CA 1 | CA-9(1) |  | 
+CM 3 | CM-5(1) CM-11(1) CM-11(2) |  | 
+CP 1 | CP-11 |  | 
+IA 16 | IA-2 IA-2(1) IA-2(3) IA-2(6) IA-2(8) IA-2(9) IA-2(11) IA-3 IA-3(1) IA-5(1) IA-5(2) IA-5(11) IA-5(13) IA-6 IA-7 IA-8 |  | 
+MA 1 | MA-4(6) |  | 
+MP 1 | MP-5(4) |  | 
+RA 1 | RA-5(5) |  | 
+SC 28 | SC-2 SC-2(1) SC-4 SC-5 SC-5(2) SC-7(5) SC-7(7) IC-7(8) SC-7(9) SC-7(11) SC-7(18) SC-8 SC-8(1) SC-10 SC-13 SC-15 SC-18(1) SC-18(3) SC-18(4) SC-20 SC-22 SC-23 SC-23(1) SC-23(3) SC-24 SC-28 SC-28(1) SC-39 |  | 
+SI 12 | SI-3(2) SI-3(4) SI-3(7) SI-4(4) SI-4(5) SI-4(7) SI-7(1) SI-8(2) SI-8(2) SI-10 SI-11 SI-16 |  | 
+
+- 108 Controls
+- P1
+- P2
+
 ### Secondary Reference - Security Controls List
 - 31 (15 guardrails) + 10 + 25 = 66 (guardrails subset = 48)
 
