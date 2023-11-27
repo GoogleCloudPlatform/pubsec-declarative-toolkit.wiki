@@ -6,9 +6,9 @@ See Issue ID tracking:  https://github.com/GoogleCloudPlatform/pubsec-declarativ
 - TBD - legal review for Day 2 support text
 
 ## COA 1: No Private Forks in Client GCP Organizations without Google Authorization
-The default method of initial deployment of this repository is to be from the public repository - main or other public dev branch.
+The default method of initial client deployment of this repository is to be from the public repository - main or other public dev branch. However, with prior agreement private forks can be used for specific customer requirements.
 
-Day 2 Support: Any private fork repository deployment managed by a 3rd party partner for GCP clients that are part of Google Cloud oversight must be approved first. 
+Day 2 Support: Any private fork repository deployment managed by a 3rd party partner for GCP clients that are part of Google Cloud oversight must be approved first.  GOC managed deployments can override this rule as required. 
 
 ## COA 2: Pull Request Recommendations
 - Have a github issue ID ready and link to it from the PR - describing the units of work for multi-PR work items
