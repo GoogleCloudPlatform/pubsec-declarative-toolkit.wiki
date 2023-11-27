@@ -25,6 +25,8 @@ RA 1 | RA-5(5) |  |
 SC 28 | SC-2 SC-2(1) SC-4 **SC-5** SC-5(2) **SC-7(5)** SC-7(7) IC-7(8) SC-7(9) SC-7(11) SC-7(18) **SC-8** SC-8(1) SC-10 SC-13 SC-15 SC-18(1) SC-18(3) SC-18(4) SC-20 SC-22 SC-23 SC-23(1) SC-23(3) SC-24 **SC-28** SC-28(1) SC-39 |  | 
 SI 12 | SI-3(2) SI-3(4) SI-3(7) SI-4(4) SI-4(5) SI-4(7) SI-7(1) SI-8(2) SI-8(2) SI-10 SI-11 SI-16 |  | 
 
+#### Controls Summary
+- refer to https://www.cyber.gc.ca/sites/default/files/cyber/publications/itsg33-ann4a-1-eng.pdf
 - 108 Controls
 - 2+7+5+4 = 18 P1
 - 1 P2
@@ -371,6 +373,7 @@ Example visuals for extract and/or live compliance dashboard
 # Links
   - https://cloud.google.com/security/compliance/fedramp
   - detailed ITSG-33 (2014) https://cyber.gc.ca/en/guidance/annex-2-information-system-security-risk-management-activities-itsg-33
+  - detailed ITSG-33 (2015) https://www.cyber.gc.ca/sites/default/files/cyber/publications/itsg33-ann4a-1-eng.pdf
   - summary ITSG-33 https://cyber.gc.ca/en/guidance/annex-4-identification-control-elements-security-controls-itsg-41
   - AU-2 AU-3 AU-4 AU-5 AU-16 via cloud logging fedramp compliance https://cloud.google.com/blog/products/identity-security/5-must-know-security-and-compliance-features-in-cloud-logging
   - COM https://ssc-clouddocs.canada.ca/s/com?language=en_US
