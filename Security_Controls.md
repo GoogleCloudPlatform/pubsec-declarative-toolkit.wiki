@@ -14,21 +14,21 @@ Use the new "All Products" page for a list of Google Cloud Services https://cons
 ### Recommended Security Controls List
 `Category + count` | `Controls subset P1=**bold** P2=_italic_` | `Inherited Controls` | `Guardrails Additional + `
  --- | --- | --- | ---
-AC 28 P1= P2= | **AC-2** _AC-2(2)_ _AC-2(3)_ _AC-2(4)_ AC-2(10) **AC-3** _AC-3(4)_ **AC-3(7)** **AC-3(9)** **AC-4** AC-4(21) AC-6(10) *AC-7* **AC-8** _AC-9_ _AC-9(3)_ _AC-10_ _AC-11_ _AC-11(1)_ AC-12 _AC-16(2)_ _AC-16(4)_ _AC-16(5)_ _AC-17(1)_ _AC-17(2)_ _AC-17(3)_ _AC-17(100)_ _AC-18(1)_ |  |  
-AU 16 | **AU-3** _AU-3(1)_ **AU-4(1)** _AU-5_ _AU-5(1)_ _AU-6(4)_ _AU-7_ _AU-7(1)_ _AU-7(2)_ **AU-8** _AU-8(1)_  (_AU-9_ P1?) _AU-9(2)_ (_AU-12_ P1?) _AU-12(1)_ _AU-12(2)_ |  | 
-CA 1 | _CA-9(1)_(P3) |  | 
-CM 3 | _CM-5(1)_ _CM-11(1)_ _CM-11(2)_(P3) |  | 
-CP 1 | _CP-11_(P3) |  | 
-IA 16 | **IA-2** **IA-2(1)** IA-2(3) IA-2(6) _IA-2(8)_ _IA-2(9)_ _IA-2(11)_ **IA-3** _IA-3(1)_ **IA-5(1)** _IA-5(2)_ IA-5(11) _IA-5(13)_ (from P1) **IA-6** _IA-7_ _IA-8_ (from P1) |  | 
-MA 1 | _MA-4(6)_(P3) |  | 
-MP 1 | _MP-5(4)_ |  | 
+AC 28 P1=7 P2=17 | **AC-2** _AC-2(2)_ _AC-2(3)_ _AC-2(4)_ AC-2(10) **AC-3** _AC-3(4)_ **AC-3(7)** **AC-3(9)** **AC-4** AC-4(21) AC-6(10) **AC-7** **AC-8** _AC-9_ _AC-9(3)_ _AC-10_ _AC-11_ _AC-11(1)_ AC-12 _AC-16(2)_ _AC-16(4)_ _AC-16(5)_ _AC-17(1)_ _AC-17(2)_ _AC-17(3)_ _AC-17(100)_ _AC-18(1)_ |  |  
+AU 16 P1=3 P2=13| **AU-3** _AU-3(1)_ **AU-4(1)** _AU-5_ _AU-5(1)_ _AU-6(4)_ _AU-7_ _AU-7(1)_ _AU-7(2)_ **AU-8** _AU-8(1)_  (_AU-9_ P1?) _AU-9(2)_ (_AU-12_ P1?) _AU-12(1)_ _AU-12(2)_ |  | 
+CA 1 P3=1 | _CA-9(1)_(P3) |  | 
+CM 3 P2=2 P3=1| _CM-5(1)_ _CM-11(1)_ _CM-11(2)_(P3) |  | 
+CP 1 P3=1 | _CP-11_(P3) |  | 
+IA 16 P1=5 P2=8 | **IA-2** **IA-2(1)** IA-2(3) IA-2(6) _IA-2(8)_ _IA-2(9)_ _IA-2(11)_ **IA-3** _IA-3(1)_ **IA-5(1)** _IA-5(2)_ IA-5(11) _IA-5(13)_ (from P1) **IA-6** _IA-7_ _IA-8_ (from P1) |  | 
+MA 1 P3=1 | _MA-4(6)_(P3) |  | 
+MP 1 P2=1 | _MP-5(4)_ |  | 
 RA 1 | RA-5(5) |  | 
-SC 28 | **SC-2** _SC-2(1)_ SC-4 **SC-5** _SC-5(2)_ **SC-7(5)** _SC-7(7)_ _SC-7(8)_ **SC-7(9)** _SC-7(11)_ _SC-7(18)_ **SC-8** _SC-8(1)_ _SC-10_(P3) _SC-13_(P3) _SC-15_(P3) _SC-18(1)_ _SC-18(3)_ _SC-18(4)_ SC-20 _SC-22_ (P3) _SC-23_ SC-23(1) _SC-23(3_) **SC-24** **SC-28** _SC-28(1)_ SC-39 |  | 
-SI 12 | _SI-3(2)_ _SI-3(4)_ _SI-3(7)_(P3) _SI-4(4)_ _SI-4(5)_ _SI-4(7)_ _SI-7(1)_ _SI-8(2)_ _SI-10_(P3) _SI-11_(P3) _SI-16_ |  | 
+SC 28 P1=7 P2=12 P3=4 | **SC-2** _SC-2(1)_ SC-4 **SC-5** _SC-5(2)_ **SC-7(5)** _SC-7(7)_ _SC-7(8)_ **SC-7(9)** _SC-7(11)_ _SC-7(18)_ **SC-8** _SC-8(1)_ _SC-10_(P3) _SC-13_(P3) _SC-15_(P3) _SC-18(1)_ _SC-18(3)_ _SC-18(4)_ SC-20 _SC-22_(P3) _SC-23_ SC-23(1) _SC-23(3)_ **SC-24** **SC-28** _SC-28(1)_ SC-39 |  | 
+SI 11 P2=8 P3=3 | _SI-3(2)_ _SI-3(4)_ _SI-3(7)_(P3) _SI-4(4)_ _SI-4(5)_ _SI-4(7)_ _SI-7(1)_ _SI-8(2)_ _SI-10_(P3) _SI-11_(P3) _SI-16_ |  | 
 
 #### Controls Summary
 - refer to https://www.cyber.gc.ca/sites/default/files/cyber/publications/itsg33-ann4a-1-eng.pdf
-- 108 Controls
+- 107 Controls
 - P1 = 
 - P2 = 
 - P3 = 11 = CA-9(1) CM-11(2) CP-11 MA-6 SC-10 SC-13 SC-15 SC-22 SI-3(7) SI-10 SI-11
