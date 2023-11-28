@@ -1,5 +1,7 @@
 # Documentation
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Documentation
+- https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller
+
 
 # Architecture
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/737
