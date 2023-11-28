@@ -876,6 +876,7 @@ Matching IAM view
 ## kpt delete - reconcile fails
 - check dependencies not met in the deployment blocking the delete - in the GKE object view
 - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/587
+
 # Links
 - CC get resource status https://cloud.google.com/config-connector/docs/how-to/monitoring-your-resources#listing_all_resources
 - CFT https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/tree/master/config-connector/solutions
@@ -884,6 +885,7 @@ Matching IAM view
 - KPT reference https://kpt.dev/reference/schema/plan/
 - Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
 - https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
+- https://cloud.google.com/config-connector/docs/concepts/reconciliation#configuring_the_reconciliation_interval
 
 
 # Reference Architecture
