@@ -414,4 +414,5 @@ Example visuals for extract and/or live compliance dashboard
   - AU-2 AU-3 AU-4 AU-5 AU-16 via cloud logging fedramp compliance https://cloud.google.com/blog/products/identity-security/5-must-know-security-and-compliance-features-in-cloud-logging
   - COM https://ssc-clouddocs.canada.ca/s/com?language=en_US
   - https://cloud-services-infonuagiques.canada.ca/
+  - https://cloud.google.com/blog/products/identity-security/expanding-gke-posture-policy-controller-violations-now-in-security-command-center
 
