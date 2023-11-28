@@ -7,6 +7,7 @@
 - TODO: add P1 and optionally P2 controls - 
 Use the new "All Products" page for a list of Google Cloud Services https://console.cloud.google.com/products
 
+### Controls to 
 ### Controls to Code Mappings
 (From generated source)
 - **https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/securitycontrols.md**
@@ -41,6 +42,9 @@ Use the new "All Products" page for a list of Google Cloud Services https://cons
 
 (From KRM tagging)
 ### Controls to GCP Services Mappings
+### Controls to Landing Zone Deployment Runtime Inventory
+- Screen captures of the landing zone inventory requires a live landing zone deployed with at least the base packages configuration detailed in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps#landing-zone-package-dependencies
+
 
 
 ### Recommended Security Controls List
@@ -65,7 +69,7 @@ SI 11 P2=8 P3=3 | _SI-3(2)_ _SI-3(4)_ _SI-3(7)_(P3) _SI-4(4)_ _SI-4(5)_ _SI-4(7)
 - P2 = 61
 - P3 = 11 = CA-9(1) CM-11(2) CP-11 MA-6 SC-10 SC-13 SC-15 SC-22 SI-3(7) SI-10 SI-11
 - Uncategorized = 13
-- secondary reference (hyperlinked) = 8 = AC-2(2) AC-3 AC-4 AC-12 AU-3 IA-2 SC-13 SC-28
+- secondary reference (hyperlinked) overlap = 8 = AC-2(2) AC-3 AC-4 AC-12 AU-3 IA-2 SC-13 SC-28
 
 ### Secondary Reference - Security Controls List
 - 31 (15 guardrails) + 10 + 25 = 66 (guardrails subset = 48)
@@ -415,4 +419,5 @@ Example visuals for extract and/or live compliance dashboard
   - COM https://ssc-clouddocs.canada.ca/s/com?language=en_US
   - https://cloud-services-infonuagiques.canada.ca/
   - https://cloud.google.com/blog/products/identity-security/expanding-gke-posture-policy-controller-violations-now-in-security-command-center
+  - https://blog.google/technology/safety-security/why-were-committing-10-billion-to-advance-cybersecurity/
 
