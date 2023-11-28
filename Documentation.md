@@ -12,6 +12,9 @@ https://docs.google.com/presentation/d/13sjT2tJ4yLIYGRREE3wBrylB1OvcEMpKdquVuJB_
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/README.md
 
 ## Config Controller (KRM) and Config Sync (CSR/Git)
+- see https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt#delete_the_resources
+- see https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
+- see https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#delete_the_individual_resources
 - CC get resource status https://cloud.google.com/config-connector/docs/how-to/monitoring-your-resources#listing_all_resources
 - CFT https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/tree/master/config-connector/solutions
 - KCC https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions
