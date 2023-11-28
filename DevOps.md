@@ -242,6 +242,7 @@ resourcemanagerpolicy.resourcemanager.cnrm.cloud.google.com/compute-require-shie
 
 ### Scenarios
 - https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
+- https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#delete_the_individual_resources
 - workflow 1 - shut down cluster only (create kcc cluster - create lz (render kpt lz packages) - delete kcc cluster - recreate cluster (automatically acquire gcp resources)
 - workflow 2 - shut down lz and cluster (create kcc cluster - create lz (render kpt lz packages) - delete lz packages - delete kcc cluster 
 
@@ -271,6 +272,7 @@ kpt live apply core-landing-zone --reconcile-timeout=2m --output=table
 
 **delete lz** = (including liens)
 - https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
+- https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#delete_the_individual_resources
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/dev/solutions/landing-zone/deployment.sh#L198C8-L198C8
 ```
 gcloud alpha resource-manager liens delete $NONPROD_LIEN # all 3
@@ -854,6 +856,7 @@ Matching IAM view
 
 ## Delete the landing zone
 - see https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
+- see https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#delete_the_individual_resources
 - see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/593
 
 - Keep the deletions split out by namespace for now
