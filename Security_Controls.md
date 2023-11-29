@@ -94,9 +94,9 @@ V20231128
  **[AC-3](#secondary-reference---security-controls-list)** | [1]()
  _AC-3(4)_ | [1]()
  **AC-3(7)** | [1]()
- **AC-3(9)** | [1]()
- **[AC-4](#secondary-reference---security-controls-list)** | [1]()
- AC-4(21) | [1]()
+ **AC-3(9)** | [1](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L20)
+ **[AC-4](#secondary-reference---security-controls-list)** | [1](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L20)
+ AC-4(21) | [1](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L20)
  AC-6(10) | [1]()
  **AC-7** | [1]()
  **AC-8** | [1]()
@@ -159,11 +159,11 @@ V20231128
  SC-4 | [1]()
  **SC-5** | [1]()
  _SC-5(2)_ | [1]()
- **SC-7(5)** | [1]()
+ **SC-7(5)** | [1](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L20)
  _SC-7(7)_ | [1]()
- _SC-7(8)_ | [1]()
- **SC-7(9)** | [1]()
- _SC-7(11)_ | [1]()
+ _SC-7(8)_ | [1](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L20)
+ **SC-7(9)** | [1](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L20)
+ _SC-7(11)_ | [1](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L20)
  _SC-7(18)_ | [1]()
  **SC-8** | [1]()
  _SC-8(1)_ | [1]()
@@ -194,6 +194,11 @@ V20231128
  _SI-11_(P3) | [1]()
  _SI-16_ | [1]()
 
+### Service to Controls Mappings
+
+ `Package` |  `Module` |`File` | `Code - Kind` | `Controls`
+ --- | --- | --- | --- | ---  
+[client-landing-zone](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/client-landing-zone) | [client-folder/firewall-policy/rules](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/client-landing-zone/client-folder/firewall-policy/rules) | [defaults](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml) | [computeFirewallPolicyRule](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L20) [2](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L47) [3](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L75) [4](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L103) | AC-3(9), AC-4, AC-4(21), SC-7(5), SC-7(8), SC-7(9), SC-7(11) 
 
 
 ## Secondary Reference - Security Controls List
