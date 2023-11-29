@@ -174,7 +174,7 @@ V20231128
  _SC-18(3)_ | [1]()
  _SC-18(4)_ | [1]()
  SC-20 | [1]()
- _SC-22_(P3) | [1]()
+ _SC-22_(P3) | [1](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/standard/applications-infrastructure/host-project/network/psc/google-apis/dns.yaml#L18) [2](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/standard/applications-infrastructure/host-project/network/psc/google-apis/dns.yaml#L38)
  _SC-23_ | [1]()
  SC-23(1) | [1]()
  _SC-23(3)_ | [1]()
@@ -199,6 +199,13 @@ V20231128
  `Package` |  `Module` |`File` | `Code - Kind` | `Controls`
  --- | --- | --- | --- | ---  
 [client-landing-zone](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/client-landing-zone) | [client-folder/firewall-policy/rules](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/client-landing-zone/client-folder/firewall-policy/rules) | [defaults](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml) | [computeFirewallPolicyRule](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L20) [2](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L47) [3](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L75) [4](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/firewall-policy/rules/defaults.yaml#L103) | AC-3(9), AC-4, AC-4(21), SC-7(5), SC-7(8), SC-7(9), SC-7(11) 
+ [client-landing-zone](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/) | [client-folder/standard/applications-infrastructure/host-project/network/psc/google-apis](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/client-landing-zone/client-folder/standard/applications-infrastructure/host-project/network/psc/google-apis) | [dns.yaml](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/standard/applications-infrastructure/host-project/network/psc/google-apis/dns.yaml) | [DNSManagedZone](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/standard/applications-infrastructure/host-project/network/psc/google-apis/dns.yaml#L18) | SC-22
+ | | | |  [DNSRecordSet](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/client-folder/standard/applications-infrastructure/host-project/network/psc/google-apis/dns.yaml#L38) | SC-22
+ | | | |
+
+### Controls
+
+#### SC-22: 
 
 
 ## Secondary Reference - Security Controls List
