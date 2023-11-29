@@ -3,7 +3,7 @@
 - ITSG-33 Controls Details are available at the 2015 version of https://www.cyber.gc.ca/sites/default/files/cyber/publications/itsg33-ann4a-1-eng.pdf
 
 ## Controls Coverage
-
+pending: GCP Service extraction into securitycontrols.md https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/746
 Use the new "All Products" page for a list of Google Cloud Services https://console.cloud.google.com/products
 
 
