@@ -4,12 +4,11 @@
 
 ## Controls Coverage
 
-- TODO: add P1 and optionally P2 controls - 
 Use the new "All Products" page for a list of Google Cloud Services https://console.cloud.google.com/products
 
-### Controls to 
+
 ### Controls to Code Mappings
-(From generated source)
+(From generated source - 20231128)
 - **https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-landing-zone/securitycontrols.md**
 - **https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-project-setup/securitycontrols.md**
 - **https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/solutions/client-setup/securitycontrols.md**
@@ -41,13 +40,15 @@ Use the new "All Products" page for a list of Google Cloud Services https://cons
 (From yaml comments)
 
 (From KRM tagging)
+
 ### Controls to GCP Services Mappings
 ### Controls to Landing Zone Deployment Runtime Inventory
 - Screen captures of the landing zone inventory requires a live landing zone deployed with at least the base packages configuration detailed in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps#landing-zone-package-dependencies
 
+### 
 
 
-### Recommended Security Controls List
+## Recommended Security Controls List
 `Category + count` | `Controls subset P1=**bold** P2=_italic_` | `Inherited Controls` | `Guardrails Additional + `
  --- | --- | --- | ---
 AC 28 P1=7 P2=17 | **AC-2** _[AC-2(2)](#secondary-reference---security-controls-list)_ _AC-2(3)_ _AC-2(4)_ AC-2(10) **[AC-3](#secondary-reference---security-controls-list)** _AC-3(4)_ **AC-3(7)** **AC-3(9)** **[AC-4](#secondary-reference---security-controls-list)** AC-4(21) AC-6(10) **AC-7** **AC-8** _AC-9_ _AC-9(3)_ _AC-10_ _AC-11_ _AC-11(1)_ [AC-12](#secondary-reference---security-controls-list) _AC-16(2)_ _AC-16(4)_ _AC-16(5)_ _AC-17(1)_ _AC-17(2)_ _AC-17(3)_ _AC-17(100)_ _AC-18(1)_ |  |  
@@ -71,7 +72,131 @@ SI 11 P2=8 P3=3 | _SI-3(2)_ _SI-3(4)_ _SI-3(7)_(P3) _SI-4(4)_ _SI-4(5)_ _SI-4(7)
 - Uncategorized = 13
 - secondary reference (hyperlinked) overlap = 8 = AC-2(2) AC-3 AC-4 AC-12 AU-3 IA-2 SC-13 SC-28
 
-### Secondary Reference - Security Controls List
+### Code to Controls Mapping
+V20231128
+
+
+ `Yaml Code` | `Controls` 
+ --- | --- 
+ a | b
+
+### Controls to Code Mapping
+V20231128
+
+
+ `Controls` | `Yaml Code` 
+ --- | --- 
+ **AC-2** | [1]()
+ _[AC-2(2)](#secondary-reference---security-controls-list)_ | [1]()
+ _AC-2(3)_ | [1]()
+ _AC-2(4)_ | [1]()
+ AC-2(10) | [1]()
+ **[AC-3](#secondary-reference---security-controls-list)** | [1]()
+ _AC-3(4)_ | [1]()
+ **AC-3(7)** | [1]()
+ **AC-3(9)** | [1]()
+ **[AC-4](#secondary-reference---security-controls-list)** | [1]()
+ AC-4(21) | [1]()
+ AC-6(10) | [1]()
+ **AC-7** | [1]()
+ **AC-8** | [1]()
+ _AC-9_ | [1]()
+ _AC-9(3)_ | [1]()
+ _AC-10_ | [1]()
+ _AC-11_ | [1]()
+ _AC-11(1)_ | [1]()
+ [AC-12](#secondary-reference---security-controls-list) | [1]()
+ _AC-16(2)_ | [1]()
+ _AC-16(4)_ | [1]()
+ _AC-16(5)_ | [1]()
+ _AC-17(1)_ | [1]()
+ _AC-17(2)_ | [1]()
+ _AC-17(3)_ | [1]()
+ _AC-17(100)_ | [1]()
+ _AC-18(1)_ | [1]()
+ **[AU-3](#secondary-reference---security-controls-list)** | [1]()
+ _AU-3(1)_ | [1]()
+ **AU-4(1)** | [1]()
+ _AU-5_ | [1]()
+ _AU-5(1)_ | [1]()
+ _AU-6(4)_ | [1]()
+ _AU-7_ | [1]()
+ _AU-7(1)_ | [1]()
+ _AU-7(2)_ | [1]()
+ **AU-8** | [1]()
+ _AU-8(1)_ | [1]()
+ (_AU-9_ P1?) | [1]()
+ _AU-9(2)_ | [1]()
+ (_AU-12_ P1?) | [1]()
+ _AU-12(1)_ | [1]()
+ _AU-12(2)_ | [1]()
+ _CA-9(1)_(P3) | [1]()
+ _CM-5(1)_ | [1]()
+ _CM-11(1)_ | [1]()
+ _CM-11(2)_(P3) | [1]()
+ _CP-11_(P3) | [1]()
+ **[IA-2](#secondary-reference---security-controls-list)** | [1]()
+ **IA-2(1)** | [1]()
+ IA-2(3) | [1]()
+ IA-2(6) | [1]()
+ _IA-2(8)_ | [1]()
+ _IA-2(9)_ | [1]()
+ _IA-2(11)_ | [1]()
+ **IA-3** | [1]()
+ _IA-3(1)_ | [1]()
+ **IA-5(1)** | [1]()
+ _IA-5(2)_ | [1]()
+ IA-5(11) | [1]()
+ _IA-5(13)_ (from P1) | [1]()
+ **IA-6** | [1]()
+ _IA-7_ | [1]()
+ _IA-8_ (from P1) | [1]()
+ _MA-4(6)_(P3) | [1]()
+ _MP-5(4)_ | [1]()
+ RA-5(5) | [1]()
+ **SC-2** | [1]()
+ _SC-2(1)_ | [1]()
+ SC-4 | [1]()
+ **SC-5** | [1]()
+ _SC-5(2)_ | [1]()
+ **SC-7(5)** | [1]()
+ _SC-7(7)_ | [1]()
+ _SC-7(8)_ | [1]()
+ **SC-7(9)** | [1]()
+ _SC-7(11)_ | [1]()
+ _SC-7(18)_ | [1]()
+ **SC-8** | [1]()
+ _SC-8(1)_ | [1]()
+ _SC-10_(P3) | [1]()
+ _[SC-13](#secondary-reference---security-controls-list)_(P3) | [1]()
+ _SC-15_(P3) | [1]()
+ _SC-18(1)_ | [1]()
+ _SC-18(3)_ | [1]()
+ _SC-18(4)_ | [1]()
+ SC-20 | [1]()
+ _SC-22_(P3) | [1]()
+ _SC-23_ | [1]()
+ SC-23(1) | [1]()
+ _SC-23(3)_ | [1]()
+ **SC-24** | [1]()
+ **[SC-28](#secondary-reference---security-controls-list)** | [1]()
+ _SC-28(1)_ | [1]()
+ SC-39 | [1]()
+ _SI-3(2)_ | [1]()
+ _SI-3(4)_ | [1]()
+ _SI-3(7)_(P3) | [1]()
+ _SI-4(4)_ | [1]()
+ _SI-4(5)_ | [1]()
+ _SI-4(7)_ | [1]()
+ _SI-7(1)_ | [1]()
+ _SI-8(2)_ | [1]()
+ _SI-10_(P3) | [1]()
+ _SI-11_(P3) | [1]()
+ _SI-16_ | [1]()
+
+
+
+## Secondary Reference - Security Controls List
 - 31 (15 guardrails) + 10 + 25 = 66 (guardrails subset = 48)
 
  `Category` | `31 Controls highlighted 20 P1 in bold, 11 P2- in italic GR + ` | `10 Extended/Inherited Controls` | `25 Guardrails Additional + `
