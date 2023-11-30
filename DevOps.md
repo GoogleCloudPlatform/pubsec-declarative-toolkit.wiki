@@ -862,12 +862,16 @@ Matching IAM view
 - see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/593
 
 - Keep the deletions split out by namespace for now
+- 20231130 - restest with the required order - config-control (with permissions last) - re: comment from Alain in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/pull/740
 ```
   kubectl delete gcp -n projects --all
   kubectl delete gcp -n networking --all
   kubectl delete gcp -n hierarchy --all
   kubectl delete gcp -n policies --all
   kubectl delete gcp -n logging --all
+
+  # retest and adjust order above and add
+  kubectl delete gcp -n config-control --all
 ```
 
 ## Delete the KCC GKE custer
