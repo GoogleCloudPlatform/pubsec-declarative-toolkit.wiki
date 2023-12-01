@@ -1,4 +1,5 @@
 # Documentation Links
+- Main repo https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit#gcp-pubsec-declarative-toolkit
 - gcp-documentation repo - architecture and role based documentation
 https://github.com/ssc-spc-ccoe-cei/gcp-documentation/blob/main/Architecture/Repository%20Structure.md
 - gcp-tools repo - scripts, container definition for working with the LZ
