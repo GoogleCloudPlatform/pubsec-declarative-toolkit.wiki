@@ -696,6 +696,7 @@ gcloud organizations add-iam-policy-binding $ORG_ID --member=user:$USER_EMAIL --
 # Workflow Examples
 ## Developer Workflows
 # FAQ
+- see Landing Zone procedures around create/update/delete package deployment actions - in addition to mitigation of incomplete/misconfigured/miscoded partial service deployments/deletes and their dependencies https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/750
 ## Deployment: Determine kubernetes gcp service status
 If during deployment of a particular solution package you see that there are errors during kpt apply - check the pod status.
 Checking a pod in kubernetes is done using the **describe** command of **kubectl**.
