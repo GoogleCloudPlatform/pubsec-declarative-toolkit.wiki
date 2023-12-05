@@ -862,6 +862,14 @@ Matching IAM view
 - see https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#delete_the_individual_resources
 - see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/593
 
+### Delete via kpt - recommended
+
+Destroy the packages in reverse order that they were applied
+```
+kpt live destroy core-landing-zone
+
+```
+### Delete via kubectl - fallback
 - Keep the deletions split out by namespace for now
 - 20231130 - restest with the required order - config-control (with permissions last) - re: comment from Alain in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/pull/740
 ```
