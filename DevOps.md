@@ -881,6 +881,50 @@ Matching IAM view
 - check dependencies not met in the deployment blocking the delete - in the GKE object view
 - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/587
 
+# GCP Workarounds
+## GCP Organization Policy Overrides
+### GCP Organization Policy Overrides - constraint/resourceLocation policy
+- for when you need to create/move resources between regions
+- override at the organization or (preferred) project level
+- remember to limit permissions
+
+Example
+```
+michael@cloudshell:~/cuda-old (cuda-old)$ vi constraint.yaml
+michael@cloudshell:~/cuda-old (cuda-old)$ cat constraint.yaml 
+name: projects/cuda-old/policies/gcp.resourceLocations
+spec:
+  rules:
+  - values:
+      allowedValues:
+      - in:us-locations
+      - in:northamerica-northeast1-locations
+      - in:us-central1-locations
+      - in:europe-west4-locations
+      - in:northamerica-northeast2-locations
+
+michael@cloudshell:~/cuda-old (cuda-old)$ gcloud org-policies set-policy --project cuda-old constraint.yaml
+API [orgpolicy.googleapis.com] not enabled on project [cuda-old]. Would you like to enable and retry (this will take a few minutes)? (y/N)?  y
+
+Enabling service [orgpolicy.googleapis.com] on project [cuda-old]...
+Operation "operations/acat.p2-196717963363-226ffd52-3de1-4e9a-a2d4-63b8acdee616" finished successfully.
+Created policy [projects/cuda-old/policies/gcp.resourceLocations].
+name: projects/196717963363/policies/gcp.resourceLocations
+spec:
+  etag: CPTivasGEMiTsqoC
+  rules:
+  - values:
+      allowedValues:
+      - in:us-locations
+      - in:northamerica-northeast1-locations
+      - in:us-central1-locations
+      - in:europe-west4-locations
+      - in:northamerica-northeast2-locations
+  updateTime: '2023-12-05T18:52:36.625773Z'
+```
+<img width="970" alt="Screenshot 2023-12-05 at 1 53 22 PM" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/49f0428c-933b-48d2-80d1-5dcb6ff2efb5">
+
+
 # Links
 - CC get resource status https://cloud.google.com/config-connector/docs/how-to/monitoring-your-resources#listing_all_resources
 - CFT https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/tree/master/config-connector/solutions
