@@ -39,6 +39,12 @@ graph LR;
 - KPT reference https://kpt.dev/reference/schema/plan/
 - Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
 
+## Monorepo LZ 
+Follow monorepo instructions from SSC around the hydration script (wraps kpt fn render)
+- https://github.com/ssc-spc-ccoe-cei/gcp-documentation/blob/main/Landing%20Zone%20Operations/Building.md
+- https://github.com/ssc-spc-ccoe-cei/gcp-documentation/blob/main/Landing%20Zone%20Operations/Changing.md#step-3---hydrate
+- 
+
 
 ## Fully Automated Landing Zone Install
 
