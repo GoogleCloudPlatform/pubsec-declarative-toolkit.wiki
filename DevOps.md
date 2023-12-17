@@ -875,6 +875,13 @@ Destroy the packages in reverse order that they were applied
 ```
 kpt live destroy core-landing-zone
 
+
+reconcile phase finished
+inventory update started
+inventory update finished
+delete result: 90 attempted, 90 successful, 0 skipped, 0 failed
+reconcile result: 90 attempted, 90 successful, 0 skipped, 0 failed, 0 timed out
+
 ```
 ### Delete via kubectl - fallback
 - Keep the deletions split out by namespace for now
