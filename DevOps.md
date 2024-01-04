@@ -59,7 +59,10 @@ Follow monorepo instructions from SSC around the hydration script (wraps kpt fn 
 - create a HD kpt folder like ~/kcc/kpt
 - create a root gcp folder
 - create a bootstrap project like kcc-kls (use your domain as a unique id for example kcc.landing.systems = kls)
-- we get the project number and id from the bootstrap project (for vars.sh to write out setters.yaml)
+- we get the [Project Number](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh446-hub/solutions/setup.sh#L227) and id from the bootstrap project (for vars.sh to write out setters.yaml)
+```
+PROJECT_NUMBER=$(gcloud projects list --filter="${CC_PROJECT_ID}" '--format=value(PROJECT_NUMBER)')
+```
 - fill out setters.yaml and save it in place in your repo
 - gcloud config set project <bootstrap_project>
 - in ~/kcc/github/pubsec-declarative-toolkit/solutions run the setup.sh script after editing vars.sh
