@@ -10,7 +10,7 @@ By default, a Billing Account can only be linked to a certain number of projects
 https://support.google.com/code/contact/billing_quota_increase
 
 #### Project Quota
-- default 50 per organization - add 20-50 at a time
+- default 12-50 per organization - add 20-50 at a time
 https://support.google.com/code/contact/project_quota_increase
 
 To submit a quota increase follow the next steps:
