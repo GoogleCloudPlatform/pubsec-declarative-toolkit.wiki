@@ -741,6 +741,8 @@ Status:
     Message:               Update call failed: error fetching live state: error reading underlying resource: summary: Error when reading or editing organizations/123456789012/roles/FortigateSdnViewer: googleapi: Error 403: You don't have permission to get the role at organizations/123456789012/roles/FortigateSdnViewer.
 ```
 ## Deployment: Verifying kubernetes GCP resources
+- see https://cloud.google.com/config-connector/docs/how-to/monitoring-your-resources#listing_all_resources
+
 For example the following check is on a system with core-landing-zone deployed and hub-env partially deployed - we are search on the flag "Ready" = **False**
 ```
 first get our GCP namespaces
