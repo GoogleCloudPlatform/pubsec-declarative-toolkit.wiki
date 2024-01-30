@@ -800,7 +800,25 @@ folders.resourcemanager.cnrm.cloud.google.com
 ```
 ## Checking cnrm logs
 ```
-kubectl logs cnrm-controller-manager-an2pybqaeabb4z3gjrpq-0 -n cnrm-system
+get controller pod
+michael@cloudshell:~/kcc-cso/kpt (kcc-cso-4380)$ kubectl get pods --all-namespaces | grep cnrm
+cnrm-system                       cnrm-controller-manager-2ngn5mteag2v6r5itiwa-0            2/2     Running   0               77m
+cnrm-system                       cnrm-controller-manager-c3w3isgmjny4adkmvixa-0            2/2     Running   0               76m
+cnrm-system                       cnrm-controller-manager-it3zylhy24y5aobjjbha-0            2/2     Running   0               76m
+cnrm-system                       cnrm-controller-manager-jl4awbbvx5nutfp7yq3a-0            2/2     Running   0               77m
+cnrm-system                       cnrm-controller-manager-ovcmntvmtm3wq73uhuzq-0            2/2     Running   0               76m
+cnrm-system                       cnrm-controller-manager-p2jcfga4lzvznyzcjuha-0            2/2     Running   0               4h45m
+cnrm-system                       cnrm-controller-manager-yfi5fm3zvyuoan6qjobq-0            2/2     Running   0               76m
+cnrm-system                       cnrm-controller-manager-zw3egolzoau5iyevttxa-0            2/2     Running   0               76m
+cnrm-system                       cnrm-deletiondefender-0                                   1/1     Running   0               4h38m
+cnrm-system                       cnrm-resource-stats-recorder-6b78d6845b-b5mdr             2/2     Running   0               4h41m
+cnrm-system                       cnrm-unmanaged-detector-0                                 1/1     Running   0               4h41m
+cnrm-system                       cnrm-webhook-manager-6f9999f7fb-75z5c                     1/1     Running   0               4h38m
+cnrm-system                       cnrm-webhook-manager-6f9999f7fb-bqfzt                     1/1     Running   0               73m
+cnrm-system                       cnrm-webhook-manager-6f9999f7fb-d952k                     1/1     Running   0               77m
+cnrm-system                       cnrm-webhook-manager-6f9999f7fb-jp7sp                     1/1     Running   0               4h41m
+
+kubectl logs cnrm-controller-manager-2ngn5mteag2v6r5itiwa-0  -n cnrm-system
 ```
 
 ## Continue KPT fn render after failed services fixed
