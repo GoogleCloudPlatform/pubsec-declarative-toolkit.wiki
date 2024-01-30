@@ -822,6 +822,7 @@ kubectl logs cnrm-controller-manager-2ngn5mteag2v6r5itiwa-0  -n cnrm-system
 ```
 
 ## Continue KPT fn render after failed services fixed
+- expand these developer docs in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/800
 Sometimes some services high in the dependency block for example folder and project creation.
 Here is an example where a missing role on the GKE Yakima service account blocked iam access.
 The role is added to the automation script and/or manually added in IAM and the resources get fixed - however, to fix the dependencies - do another run of kpt.
