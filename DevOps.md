@@ -277,11 +277,12 @@ else
 
 **create lz** = 
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/dev/solutions/landing-zone/deployment.sh#L165
+see reconcile-timeout in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/802
 ```
 # packages core-landing-zone, client-landing-zone, client-setup, project/hub-env
 kpt live init core-landing-zone --namespace config-control --force
 kpt fn render core landing-zone
-kpt live apply core-landing-zone --reconcile-timeout=2m --output=table
+kpt live apply core-landing-zone --reconcile-timeout=15m --output=table
 
 ```
 
