@@ -17,6 +17,10 @@ There are direct/deploy-time and indirect/runtime dependencies (required/optiona
 For example the hub-env deployment needs the networking-sa service account defined in core-landing-zone.
 An example of a indirect optional package is the org-policies folder in any package - it is optional for development but recommended for production.
 
+<img width="669" alt="Screenshot 2024-01-31 at 11 43 04" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/8ec54d22-00c2-46ff-9084-007c56b32ed0">
+
+
+
 ```mermaid
 graph LR;
     style LZV2 fill:#44f,stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
