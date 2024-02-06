@@ -30,7 +30,7 @@ graph LR;
     project/hub-env-->core-landing-zone;
     client-setup;
     client-landing-zone;
-    client-project-setup( x N);
+    client-project-setup;
     gatekeeper-policies;
 
 ```
