@@ -9,9 +9,18 @@
 
 
 # Inventory
-## package: core-landing-zone
+## Package: core-landing-zone
 ### Log Sinks
-### Package: core-landing-zone
 
 <img width="696" alt="Screenshot 2024-01-31 at 11 46 20" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/5da7bcc3-dac3-4edb-82d2-11c903cc7902">
 
+## Package: client-setup
+
+## Package: client-landing-zone
+
+## Package: client-project-setupe
+
+## Package: projects/hub-env
+- IaaS security - not serverless Firewall Plus
+
+## Package: gatekeeper-policies
