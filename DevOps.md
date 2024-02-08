@@ -1107,6 +1107,7 @@ spec:
 - Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
 - https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
 - https://cloud.google.com/config-connector/docs/concepts/reconciliation#configuring_the_reconciliation_interval
+- Config Controller HA https://cloud.google.com/anthos-config-management/docs/how-to/config-controller-availability
 
 
 # Reference Architecture
