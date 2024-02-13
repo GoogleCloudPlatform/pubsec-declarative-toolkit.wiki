@@ -31,6 +31,7 @@ graph LR;
     client-setup-->kcc-management-project;
     client-landing-zone-->client-setup;
     client-project-setup-->client-landing-zone;
+    client-project-setup-->client-management-project;
     gatekeeper-policies;
 
     kcc-management-project;
