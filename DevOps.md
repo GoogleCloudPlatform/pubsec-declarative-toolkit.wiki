@@ -45,9 +45,19 @@ graph LR;
     %% mapped and documented
     project/hub-env-->core-landing-zone;
     client-setup;
-    client-landing-zone;
-    client-project-setup;
+    client-setup-->dns-project;
+    client-setup-->kcc-management-project;
+    client-landing-zone-->client-setup;
+    client-project-setup-->client-landing-zone;
     gatekeeper-policies;
+
+    kcc-management-project;
+    core-landing-zone-->kcc-management-project;
+    dns-project-->core-landing-zone;
+    logging-project-->core-landing-zone;
+    client-management-project-->client-setup;
+    host-project-->client-landing-zone;
+    
 
 ```
 [mermaid - diagrams as code](https://mermaid-js.github.io/mermaid/#/flowchart?id=graph)
