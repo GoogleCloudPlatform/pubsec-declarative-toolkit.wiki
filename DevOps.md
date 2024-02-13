@@ -24,6 +24,7 @@ graph LR;
     style LZV2 fill:#44f,stroke:#f66,stroke-width:2px,color:#fff,stroke-dasharray: 5 5
     %% mapped and documented
     project/hub-env-->core-landing-zone;
+    client-project-->client-project-setup;
     client-setup;
     client-setup-->dns-project;
     client-setup-->kcc-management-project;
