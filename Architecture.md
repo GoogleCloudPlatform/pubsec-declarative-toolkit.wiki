@@ -18,7 +18,7 @@
 
 ## Package: client-landing-zone
 
-## Package: client-project-setupe
+## Package: client-project-setup
 
 ## Package: projects/hub-env
 - IaaS security - not serverless Firewall Plus
