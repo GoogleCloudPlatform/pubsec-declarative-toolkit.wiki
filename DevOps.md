@@ -63,6 +63,10 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 
 ### Package: client-project-setup
 
+### Package: projects/hub-env
+- IaaS security - not serverless Firewall Plus
+
+## Package: gatekeeper-policies
 
 # Landing Zone Solutions
 - CFT https://github.com/GoogleCloudPlatform/cloud-foundation-toolkit/tree/master/config-connector/solutions
