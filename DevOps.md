@@ -21,6 +21,19 @@ An example of a indirect optional package is the org-policies folder in any pack
 
 <img width="696" alt="Screenshot 2024-01-31 at 11 46 20" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/5da7bcc3-dac3-4edb-82d2-11c903cc7902">
 
+### Package: client-setup
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/onboarding-client.md#add-client-setup-package
+
+### Package: client-landing-zone
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/onboarding-client.md#add-the-client-landing-zone-package 
+
+Resource manager view for combined (core-landing-zone, client-setup and client-landing-zone)
+
+<img width="1553" alt="Screenshot 2024-02-13 at 13 34 26" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/5dc26d24-9ed5-4d5b-be5d-535c554e94df">
+
+
+### Package: client-project-setup
+
 
 
 ```mermaid
