@@ -45,6 +45,8 @@ graph LR;
 ```
 [mermaid - diagrams as code](https://mermaid-js.github.io/mermaid/#/flowchart?id=graph)
 
+### Full client package structure
+<img width="919" alt="Screenshot 2024-02-13 at 23 20 41" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/6def5dd9-89c7-4180-9a52-999675298978">
 
 ### Package: core-landing-zone
 
