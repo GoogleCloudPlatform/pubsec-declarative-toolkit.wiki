@@ -1,7 +1,16 @@
 **Board:** https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/labels/FinOps
+
+# KCC management project
+- $13 to $15.40/day with discounts down to $9.41-$11.43/day
+
 # core-landing-zone
 - contains the GKE cluster at $9-14/day
 - if VPC flow logs are on - look at an additional $8-15/day depending on when free tier/month kicks off for >.5 TB of storage
+
+# client-setup
+# client-landing-zone
+- net-host-project-<client-name> = $0.36US/day in idle state
+# client-project-setup
 
 # hub-env
 - with core-landing-zone above 
