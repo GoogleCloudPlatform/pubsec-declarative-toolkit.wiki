@@ -344,6 +344,13 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/794
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh766-script/solutions/setup.sh#L896
 ```
 gcloud anthos config controller delete --location $REGION $CLUSTER --quiet
+
+michael@cloudshell:~/kcc-oi-20231206/github/pubsec-declarative-toolkit/solutions (kcc-oi-7970)$ gcloud anthos config controller delete --location northamerica-northeast1 kcc  --quiet
+Delete request issued for: [kcc]
+Waiting for operation [projects/kcc-oi-7970/locations/northamerica-northeast1/operations/operation-1708103535888-61182d87f07de-28fac1d2-2f39769d] to complete...working... 
+
+6 min
+Deleted instance [kcc].
 ```
 
 
