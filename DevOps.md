@@ -295,7 +295,7 @@ resourcemanagerpolicy.resourcemanager.cnrm.cloud.google.com/compute-require-shie
 ### Scenarios
 - https://cloud.google.com/config-connector/docs/how-to/managing-deleting-resources
 - https://cloud.google.com/anthos-config-management/docs/tutorials/manage-resources-config-controller#delete_the_individual_resources
-- workflow 1 - shut down cluster only (create kcc cluster - create lz (render kpt lz packages) - delete kcc cluster - recreate cluster (automatically acquire gcp resources)
+- workflow 1 - shut down cluster only (create kcc cluster - create lz (render kpt lz packages) - delete kcc cluster - recreate cluster (automatically acquire gcp resources) - see https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/794
 - workflow 2 - shut down lz and cluster (create kcc cluster - create lz (render kpt lz packages) - delete lz packages - delete kcc cluster 
 
 **prereq** = billing quota above 5, liens commented in the code, org polices (gatekeeper) omitted
@@ -333,7 +333,9 @@ kpt live destroy core-landing-zone
 ```
 
 **delete kcc cluster** = 
-https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/dev/solutions/landing-zone/deployment.sh#L206
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/794
+
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh766-script/solutions/setup.sh#L896
 ```
 gcloud anthos config controller delete --location $REGION $CLUSTER --quiet
 ```
