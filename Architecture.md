@@ -7,10 +7,6 @@
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/architecture.md
 
 # Inventory
-## Package: core-landing-zone
-### Log Sinks
-
-<img width="696" alt="Screenshot 2024-01-31 at 11 46 20" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/5da7bcc3-dac3-4edb-82d2-11c903cc7902">
 
 ## Landing Zone Package Dependencies
 
@@ -49,7 +45,7 @@ graph LR;
 <img width="919" alt="Screenshot 2024-02-13 at 23 20 41" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/6def5dd9-89c7-4180-9a52-999675298978">
 
 ### Package: core-landing-zone
-
+#### Log Sinks
 <img width="696" alt="Screenshot 2024-01-31 at 11 46 20" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/5da7bcc3-dac3-4edb-82d2-11c903cc7902">
 
 ### Package: client-setup
