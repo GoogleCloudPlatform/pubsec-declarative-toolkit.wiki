@@ -1,7 +1,9 @@
 **Board:** https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/labels/FinOps
 
 # KCC management project
-- $13 to $15.40/day with discounts down to $9.41-$11.43/day
+- $13 to $15.40/day with discounts down to $9.41-$11.43/day for a GKE cluster with 3.6vCores and 13G ram (all client packages installed)
+<img width="1243" alt="Screenshot 2024-02-16 at 11 08 09" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/25623bfc-258c-4238-b250-8217a9205713">
+
 
 # core-landing-zone
 - contains the GKE cluster at $9-14/day
