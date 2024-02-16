@@ -10,3 +10,15 @@ Welcome to the pubsec-declarative-toolkit wiki!
 - [Security Controls](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Security_Controls)
 
 
+## Ongoing Summary of Links
+- Architecture docs in progress
+[https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Architecture](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Architecture)
+
+- Documentation links including ssc docs and tools for tier3/4 service providers
+[https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Documentation](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Documentation)
+
+- DevOps triage docs
+[https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps)
+
+- Latest 5 package core/client x 3 package deployment in progress this week
+[https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/766](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/766)
