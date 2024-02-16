@@ -9,6 +9,8 @@ Welcome to the pubsec-declarative-toolkit wiki!
 - [Organization Onboarding](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Onboarding)
 - [Security Controls](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Security_Controls)
 
+Wiki backup
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/wiki-backup
 
 ## Ongoing Summary of Links
 - Architecture docs in progress
