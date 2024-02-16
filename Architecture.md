@@ -1,5 +1,7 @@
 
 # Architecture
+The SSC/GCP KCC Landing Zone is a collection of packages that together deploy a core landing zone along with 1 or more client landing zones around a shared VPC and service projects.
+## Links
 - see diagrams in https://github.com/ssc-spc-ccoe-cei/gcp-documentation/tree/main/Architecture/img
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/737
 - slide 7 of https://docs.google.com/presentation/d/1Ztqn7G2rWFlssVwC7r5Xl-WFSFCbVo6MoHJffrXScmw/edit#slide=id.g18837ac3d5a_0_0
