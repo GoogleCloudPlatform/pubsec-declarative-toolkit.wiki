@@ -338,7 +338,7 @@ gcloud alpha resource-manager liens delete $NONPROD_LIEN # all 3
 kpt live destroy core-landing-zone
 ```
 
-**delete kcc cluster** = 
+**delete kcc cluster**  
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/794
 
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh766-script/solutions/setup.sh#L896
@@ -1099,7 +1099,22 @@ reconcile result: 90 attempted, 90 successful, 0 skipped, 0 failed, 0 timed out
 ```
 
 ## Delete the KCC GKE custer
-- see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh446-hub/solutions/setup.sh
+
+
+https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/794
+
+see automation in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh766-script/solutions/setup.sh#L896
+```
+gcloud anthos config controller delete --location $REGION $CLUSTER --quiet
+
+michael@cloudshell:~/kcc-oi-20231206/github/pubsec-declarative-toolkit/solutions (kcc-oi-7970)$ gcloud anthos config controller delete --location northamerica-northeast1 kcc  --quiet
+Delete request issued for: [kcc]
+Waiting for operation [projects/kcc-oi-7970/locations/northamerica-northeast1/operations/operation-1708103535888-61182d87f07de-28fac1d2-2f39769d] to complete...working... 
+
+6 min
+Deleted instance [kcc].
+```
+
 
 ## kpt delete - reconcile fails
 - check dependencies not met in the deployment blocking the delete - in the GKE object view
