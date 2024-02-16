@@ -54,6 +54,8 @@ graph LR;
 GKE object browser - view of log sinks - specific only to the core-landing-zone
 <img width="1407" alt="Screenshot 2024-02-16 at 11 52 35" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/d8236f1a-3e58-4025-a43a-53007b0b077f">
 
+Cluster with 4 packages clz + 4 client
+<img width="1270" alt="Screenshot 2024-02-16 at 11 56 05" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/19047cd2-ffbb-472e-bc22-424710785d09">
 
 ### Package: client-setup
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/onboarding-client.md#add-client-setup-package
