@@ -6,6 +6,8 @@
 # Architecture
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/Architecture
 
+<img width="756" alt="Screenshot 2024-02-19 at 22 27 16" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/8085f9c4-4cf3-4331-9e4a-e105fecc46b5">
+
 # Landing Zone Install
 
 ## Managed vs Unmanaged Landing Zones
@@ -56,6 +58,8 @@ GKE object browser - view of log sinks - specific only to the core-landing-zone
 
 Cluster with 4 packages clz + 4 client
 <img width="1270" alt="Screenshot 2024-02-16 at 11 56 05" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/19047cd2-ffbb-472e-bc22-424710785d09">
+
+<img width="1191" alt="Screenshot 2024-02-19 at 22 22 11" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/35afe8a2-7a84-4b04-9967-f5b757b1fe9a">
 
 ### Package: client-setup
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs/landing-zone-v2/onboarding-client.md#add-client-setup-package
