@@ -16,7 +16,9 @@ The SSC/GCP KCC Landing Zone is a collection of packages that together deploy a 
 
 ## Landing Zone GCP Services Inventory
 
-<img width="1084" alt="Screenshot 2024-02-19 at 09 43 06" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/ddaf8b2e-c898-4bc3-b2f5-bf666579bcbc">
+<img width="1191" alt="Screenshot 2024-02-19 at 22 22 11" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/35afe8a2-7a84-4b04-9967-f5b757b1fe9a">
+
+
 ## Landing Zone Package Dependencies
 
 These are the dependencies on the Landing Zone packages in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions.
