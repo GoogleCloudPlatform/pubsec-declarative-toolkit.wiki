@@ -23,5 +23,7 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/wiki-back
 - DevOps triage docs
 [https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps)
 
-- Latest 5 package core/client x 3 package deployment in progress this week
+- Latest 5 package core-lz/client x 3 / hub-env package deployment in progress this week
+- script in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/gh766-script/solutions/setup.sh
+- in the branch
 [https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/766](https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/766)
