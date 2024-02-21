@@ -1,6 +1,8 @@
 use https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps
 
 # Onboarding Procedures
+## Google Workspace or Cloud Identity Accounts for Organization Onboarding
+- https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/docs/google-cloud-onboarding.md#table-of-contents
 ## Quota Increase
 
 By default, a Billing Account can only be linked to a certain number of projects, based on a variety of factors. A temporary workaround is to create additional billing accounts to get quota per account - or associate an existing billing account from another organization - see https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/main/docs/google-cloud-onboarding.md#onboarding-category-3b1-3rd-party-email-account---3rd-party-aws-route53-domain-validation---reuse-existing-billing-account
