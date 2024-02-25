@@ -21,8 +21,11 @@ Cluster with 4 packages clz + 4 client
 
 # hub-env
 - with core-landing-zone above 
-- contains 3 GCE VMs at $24/day
-- PAYG broken out is $50/day 
+- contains 3 GCE VMs at $24/day or $13/day on the N4's in the gcp-demo
+- PAYG broken out is $50/day - make sure to use BYOL
+
+<img width="322" alt="Screenshot 2024-02-25 at 15 23 44" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/4525645b-3f9c-4baf-8591-a34322823684">
+
 
 # Remaining Quotas
 ## Quota for Compute VM and GPU
