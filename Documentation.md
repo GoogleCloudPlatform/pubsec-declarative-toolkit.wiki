@@ -22,6 +22,7 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 - KCC https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions
 - Simple PubSub example to get familiar with https://cloud.google.com/config-connector/docs/how-to/getting-started
 - KPT reference https://kpt.dev/reference/schema/plan/
+- Kubernetes Config Controller yaml using only kubectl without kpt - https://medium.com/globant/infrastructure-as-code-using-kubernetes-d3d329446517
 - Google Architecture Docs on config controller and config sync https://cloud.google.com/architecture/managing-cloud-infrastructure-using-kpt
 
 ## Networking
