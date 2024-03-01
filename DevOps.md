@@ -765,6 +765,20 @@ gcloud organizations add-iam-policy-binding $ORG_ID --member=user:$USER_EMAIL --
 ## Developer Workflows
 # FAQ
 - see Landing Zone procedures around create/update/delete package deployment actions - in addition to mitigation of incomplete/misconfigured/miscoded partial service deployments/deletes and their dependencies https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/750
+
+## Connecting to the GKE cluster using kubectl
+
+## Connecting to the GKE cluster using kubectl - when there is an API group list timeout
+you get the following
+```
+michael@cloudshell:~ (kcc-cso-4380)$ kubectl get gcp -n config-control
+E0301 13:42:02.846496    1425 memcache.go:265] couldn't get current server API group list: Get "https://34.86.120.56/api?timeout=32s": dial tcp 34.86.120.56:443: i/o timeout
+
+refresh kubectl credentials
+michael@cloudshell:~ (kcc-cso-4380)$ gcloud anthos config controller get-credentials kcc --location northamerica-northeast1
+Fetching cluster endpoint and auth data.
+kubeconfig entry generated for krmapihost-kcc.
+```
 ## Deployment: Determine kubernetes gcp service status
 If during deployment of a particular solution package you see that there are errors during kpt apply - check the pod status.
 Checking a pod in kubernetes is done using the **describe** command of **kubectl**.
