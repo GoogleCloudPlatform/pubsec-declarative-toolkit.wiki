@@ -28,6 +28,12 @@ There are direct/deploy-time and indirect/runtime dependencies (required/optiona
 For example the hub-env deployment needs the networking-sa service account defined in core-landing-zone.
 An example of a indirect optional package is the org-policies folder in any package - it is optional for development but recommended for production.
 
+- core-landing-zone https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/core-landing-zone
+- client-setup - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/client-setup
+- client-landing-zone - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/client-landing-zone
+- client-project-setup - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/client-project-setup
+- guardrails - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/guardrails
+
 
 
 ```mermaid
@@ -73,6 +79,9 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 **Resource manager view** for combined (core-landing-zone, client-setup and client-landing-zone)
 
 <img width="1553" alt="Screenshot 2024-02-13 at 13 34 26" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/5dc26d24-9ed5-4d5b-be5d-535c554e94df">
+
+## Package: client-project-setup
+- client-project-setup - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/solutions/client-project-setup
 
 ## Package: projects/hub-env
 - IaaS security - not serverless Firewall Plus
