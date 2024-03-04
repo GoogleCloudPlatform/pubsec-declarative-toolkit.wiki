@@ -87,4 +87,3 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 - IaaS security - not serverless Firewall Plus
 
 ## Package: gatekeeper-policies
-### Package: client-project-setup
