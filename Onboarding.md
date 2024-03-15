@@ -781,3 +781,19 @@ NAME: nvidia-rtx-virtual-workstation-window-4-vm
 STATUS: TERMINATED
 TAGS: fingerprint=ozGpPKykoWo=,items=['nvidia-rtx-virtual-workstation-window-4-deployment']
 ```
+
+##### Resource Manager Tags on Instance via Describe
+https://cloud.google.com/sdk/gcloud/reference/compute/instances/describe
+
+```
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances describe instance-20240227-002215 --format='table(params.resourceManagerTags,tags.list())'  --zone=us-central1-a
+RESOURCE_MANAGER_TAGS: 
+TAGS: fingerprint=42WmSpB8rSM=
+```
+
+Checking
+https://cloud.google.com/sdk/gcloud/reference/resource-manager/tags/values/describe
+
+```
+
+```
