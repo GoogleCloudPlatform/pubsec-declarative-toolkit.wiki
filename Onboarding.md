@@ -859,4 +859,36 @@ tagValue: tagValues/281476455852818
 michael@cloudshell:~ (cuda-old)$ 
 ```
 
-related is that with the --effective tag - I now see the same 2 tags on the instance in gcloud that I see in the console (local and inherited) 
+related is that with the --effective tag - I now see the same 2 tags on the instance in gcloud that I see in the console (local and inherited)
+
+##### Query for tags on Instances list
+I think we may need to pipe the instance ID's from a list in the gcloud resource-manager tags bindings list - command above
+
+```
+pipe following
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format='value(id)' 
+3097255122501145313
+5839359129841279351
+8557521086831079305
+4671609422449681801
+7354295323227830391
+2110892445322145001
+2522328781629512718
+1582019458233620485
+8722103262972774360
+2076196582829647435
+3188326017067447870
+
+editing
+#!/bin/bash
+export PROJECT_NUMBER=196717963363
+export ZONE=us-central1-a
+export X1=$(gcloud compute instances list --format='value(id)')
+# --filter="name~'instance-20240227-002215'")
+echo "Instance ID: $X1"
+for i in "${X1[@]}"; do
+  gcloud resource-manager tags bindings list --parent=//compute.googleapis.com/projects/$PROJECT_NUMBER/zones/$ZONE/instances/3097255122501145313 --effective --location=$ZONE 
+  #echo $i
+done
+
+``` 
