@@ -473,6 +473,7 @@ parent: organizations/583675367868
 shortName: gpu
 updateTime: '2024-03-15T15:21:45.515777Z'
 
+
 ```
 
 ##### Create Tag Value
@@ -597,7 +598,8 @@ Listed 0 items.
 
 ```
 
-##### Bind tag to project
+##### Bind organization level tag to project
+- this one already has a value
 <img width="1375" alt="Screenshot 2024-03-15 at 13 24 07" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/34015637-a380-44e3-9082-95097d81d83d">
 
 add a 2nd tag binding to the project and then list using --effective to get both the project and instance tag bindings
@@ -685,3 +687,10 @@ michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format json --f
   }
 ]
 ```
+
+##### Check tag value is on key bound to Instance:
+
+Yes, already added key/value pair
+<img width="874" alt="Screenshot 2024-03-15 at 13 48 24" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/a67850b7-cbc4-4169-80aa-5fdec4e2e426">
+
+##### Triage json output for key/value on Instance
