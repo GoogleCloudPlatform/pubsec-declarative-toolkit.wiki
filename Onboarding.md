@@ -729,3 +729,55 @@ michael@cloudshell:~ (cuda-old)$ gcloud compute instances describe instance-2024
 michael@cloudshell:~ (cuda-old)$ 
 
 ```
+
+Checking API spec
+
+https://cloud.google.com/compute/docs/reference/rest/v1/instances/list
+```
+     "disks": [
+        {
+          "kind": string,
+ ...
+          "initializeParams": {
+...
+            "labels": {
+              string: string,
+              ...
+            },
+            "sourceSnapshot": string,
+            "architecture": enum,
+            "resourceManagerTags": {
+              string: string,
+              ...
+            },
+            "provisionedThroughput": string,
+            "enableConfidentialCompute": boolean,
+            "storagePool": string
+          },
+
+   "params": {
+        "resourceManagerTags": {
+          string: string,
+          ...
+        }
+
+empty
+
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --filter="name~'instance-20240227-002215'" --format='table(params.resourceManagerTags)' 
+RESOURCE_MANAGER_TAGS: 
+
+```
+
+
+of note there are regular instance tags via tags.list() but these are not the tags we want - we need bound params.resourceManagerTags
+https://cloud.google.com/sdk/gcloud/reference/compute/instances/add-tags
+```
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format="table(name,status,tags.list())"
+NAME: instance-20240227-002215
+STATUS: RUNNING
+TAGS: fingerprint=42WmSpB8rSM=
+
+NAME: nvidia-rtx-virtual-workstation-window-4-vm
+STATUS: TERMINATED
+TAGS: fingerprint=ozGpPKykoWo=,items=['nvidia-rtx-virtual-workstation-window-4-deployment']
+```
