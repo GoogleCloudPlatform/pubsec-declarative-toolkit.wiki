@@ -698,3 +698,34 @@ plus inherited tags from the org
 
 
 ##### Triage json output for key/value on Instance
+
+We know we have 2 tags that appear on the console for the instance in question
+- environment:dev (organization binding)
+- gpu:L4x2 (instance)
+
+we directly query again and apply jq to the output
+```
+our instance id is 3097255122501145313
+
+tags:
+  fingerprint: 42WmSpB8rSM=
+zone: https://www.googleapis.com/compute/v1/projects/cuda-old/zones/us-central1-a
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list  --filter="name~'instance-20240227-002215'"  --format="yaml" | grep tags
+tags:
+
+the tags attribute can be expanded and check params.resourceManagerTags
+
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list  --filter="name~'instance-20240227-002215'"  --format="yaml(tags)"
+---
+tags:
+  fingerprint: 42WmSpB8rSM=
+
+no
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list  --filter="name~'instance-20240227-002215'"  --format="yaml(params.resourceManagerTag)"
+---
+  null
+
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances describe instance-20240227-002215 --zone us-central1-a --format="value(tags.items)" 
+michael@cloudshell:~ (cuda-old)$ 
+
+```
