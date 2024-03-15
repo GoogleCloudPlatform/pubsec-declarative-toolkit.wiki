@@ -594,3 +594,33 @@ Listed 0 items.
 
 
 ```
+
+##### Bind tag to project
+<img width="1375" alt="Screenshot 2024-03-15 at 13 24 07" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/34015637-a380-44e3-9082-95097d81d83d">
+
+add a 2nd tag binding to the project and then list using --effective to get both the project and instance tag bindings
+```
+export TAGVALUE2_NAME=tagValues/281476455852818
+
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings create --tag-value=$TAGVALUE2_NAME --parent=//cloudresourcemanager.googleapis.com/projects/$PROJECT_NUMBER
+done: true
+response:
+  '@type': type.googleapis.com/google.cloud.resourcemanager.v3.TagBinding
+  name: tagBindings/%2F%2Fcloudresourcemanager.googleapis.com%2Fprojects%2F196717963363/tagValues/281476455852818
+  parent: //cloudresourcemanager.googleapis.com/projects/196717963363
+  tagValue: tagValues/281476455852818
+  tagValueNamespacedName: 583675367868/environment/development
+
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings list --parent=//cloudresourcemanager.googleapis.com/projects/$PROJECT_NUMBER
+---
+name: tagBindings/%2F%2Fcloudresourcemanager.googleapis.com%2Fprojects%2F196717963363/tagValues/281476455852818
+parent: //cloudresourcemanager.googleapis.com/projects/196717963363
+tagValue: tagValues/281476455852818
+```
+
+Now query both tags
+<img width="1406" alt="Screenshot 2024-03-15 at 13 29 39" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/14b7c12a-5f67-449d-9066-c60ccfcc1358">
+
+```
+
+```
