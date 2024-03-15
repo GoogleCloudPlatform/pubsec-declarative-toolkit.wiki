@@ -692,5 +692,8 @@ michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format json --f
 
 Yes, already added key/value pair
 <img width="874" alt="Screenshot 2024-03-15 at 13 48 24" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/a67850b7-cbc4-4169-80aa-5fdec4e2e426">
+plus inherited tags from the org
+<img width="1377" alt="Screenshot 2024-03-15 at 13 57 34" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/5c9a9bd5-cfe6-4d0e-8520-503cbb171837">
+
 
 ##### Triage json output for key/value on Instance
