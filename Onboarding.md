@@ -858,3 +858,5 @@ tagKeyParentName: organizations/583675367868
 tagValue: tagValues/281476455852818
 michael@cloudshell:~ (cuda-old)$ 
 ```
+
+related is that with the --effective tag - I now see the same 2 tags on the instance in gcloud that I see in the console (local and inherited) 
