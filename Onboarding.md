@@ -549,6 +549,15 @@ response:
 ##### Query Tags
 
 ```
+
+
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings list  --parent=//compute.googleapis.com/projects/$PROJECT_NUMBER/zones/$ZONE/instances/$VM_ID --location us-central1-a
+---
+name: tagBindings/%2F%2Fcompute.googleapis.com%2Fprojects%2F196717963363%2Fzones%2Fus-central1-a%2Finstances%2F3097255122501145313/tagValues/281477109412436
+parent: //compute.googleapis.com/projects/196717963363/zones/us-central1-a/instances/3097255122501145313
+tagValue: tagValues/281477109412436
+
+
 # from Martin
 michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format='table(name,labels,params.resourceManagerTags,tags.list())'
 NAME: instance-20240227-002215
@@ -561,13 +570,27 @@ LABELS: {'goog-dm': 'nvidia-rtx-virtual-workstation-window-4'}
 RESOURCE_MANAGER_TAGS: 
 TAGS: fingerprint=ozGpPKykoWo=,items=['nvidia-rtx-virtual-workstation-window-4-deployment']
 
+no resource manager tags
 ```
+```
+false positive
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --filter='tags.items:(gpu)'
+WARNING: --filter : operator evaluation is changing for consistency across Google APIs.  tags.items:gpu currently matches but will not match in the near future.  Run `gcloud topic filters` for details.
+NAME: nvidia-rtx-virtual-workstation-w-8-4gpu-vm
+ZONE: us-east4-a
+MACHINE_TYPE: g2-standard-48
+PREEMPTIBLE: 
+INTERNAL_IP: 10.150.0.3
+EXTERNAL_IP: 
+STATUS: TERMINATED
 
+```
 
 https://cloud.google.com/sdk/gcloud/reference/topic/filters
 
 ```
 michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --filter="tags.items=tagKeys/281480420865053"
 Listed 0 items.
+
 
 ```
