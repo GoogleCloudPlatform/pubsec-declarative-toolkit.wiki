@@ -418,5 +418,13 @@ the landing...zone SA is not in the BAA list below
 
 # Multi-Organization
 
-Muliti organization single pane is possible (flat model) pending details....
+Multi organization single pane is possible (flat model) pending details....
 <img width="1087" alt="Screen Shot 2023-04-13 at 11 51 59 AM" src="https://user-images.githubusercontent.com/94715080/231815565-86b2674a-730d-49fd-8cf9-9c61b3d8dd5d.png">
+
+# GCP Resources
+## Resource Manager
+### Resource Manager Tags
+- reference https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing
+- Issue https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/729
+
+
