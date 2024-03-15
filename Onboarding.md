@@ -558,7 +558,9 @@ parent: //compute.googleapis.com/projects/196717963363/zones/us-central1-a/insta
 tagValue: tagValues/281477109412436
 
 
-# from Martin
+# from Martin via the json spec for the API
+https://cloud.google.com/compute/docs/reference/rest/v1/instances/get
+
 michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format='table(name,labels,params.resourceManagerTags,tags.list())'
 NAME: instance-20240227-002215
 LABELS: {'container-vm': 'cos-stable-109-17800-147-15', 'running': 'magellan'}
@@ -621,6 +623,65 @@ tagValue: tagValues/281476455852818
 Now query both tags
 <img width="1406" alt="Screenshot 2024-03-15 at 13 29 39" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/14b7c12a-5f67-449d-9066-c60ccfcc1358">
 
-```
+start at the bottom with full raw JSON
 
+```
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format json | grep L4x2
+michael@cloudshell:~ (cuda-old)$
+
+nothing
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format json --filter="name~'instance-20240227.*'" 
+[
+  {
+    "canIpForward": false,
+    "confidentialInstanceConfig": {
+      "enableConfidentialCompute": false
+    },
+    "cpuPlatform": "Intel Broadwell",
+    "creationTimestamp": "2024-02-26T16:25:51.662-08:00",
+
+   "metadata": {
+      "fingerprint": "C6Xzi4E0dRo=",
+      "items": [
+        {
+          "key": "framework",
+          "value": "NumPy/SciPy/scikit-learn"
+        },
+        {
+          "key": "shutdown-script",
+          "value": "/opt/deeplearning/bin/shutdown_script.sh"
+        },
+        {
+          "key": "title",
+          "value": "BASE.CUDA11.3.GPU"
+        },
+        {
+          "key": "version",
+          "value": "112"
+        },
+        {
+          "key": "ssh-keys",
+
+
+    "shieldedInstanceConfig": {
+      "enableIntegrityMonitoring": true,
+      "enableSecureBoot": false,
+      "enableVtpm": true
+    },
+    "shieldedInstanceIntegrityPolicy": {
+      "updateAutoLearnPolicy": true
+    },
+    "startRestricted": false,
+    "status": "TERMINATED",
+    "tags": {
+      "fingerprint": "IBk9zLcW_is=",
+      "items": [
+        "deeplearning-vm",
+        "http-server",
+        "https-server"
+      ]
+    },
+    "zone": "https://www.googleapis.com/compute/v1/projects/cuda-old/zones/europe-west4-a"
+  }
+]
 ```
