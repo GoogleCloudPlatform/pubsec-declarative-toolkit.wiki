@@ -878,17 +878,58 @@ michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format='value(i
 8722103262972774360
 2076196582829647435
 3188326017067447870
+``` 
 
-editing
+###### Script that lists instances in a region with their resource tags
+update: use json
+
+```
+
+to run
+michael@cloudshell:~ (cuda-old)$ gcloud config set project cuda-old
+Updated property [core/project].
+michael@cloudshell:~ (cuda-old)$ ./tags.sh
+
+
 #!/bin/bash
 export PROJECT_NUMBER=196717963363
 export ZONE=us-central1-a
-export X1=$(gcloud compute instances list --format='value(id)')
-# --filter="name~'instance-20240227-002215'")
-echo "Instance ID: $X1"
-for i in "${X1[@]}"; do
-  gcloud resource-manager tags bindings list --parent=//compute.googleapis.com/projects/$PROJECT_NUMBER/zones/$ZONE/instances/3097255122501145313 --effective --location=$ZONE 
-  #echo $i
+export X1=$(gcloud compute instances list --format='value(id)' --filter="zone~'${ZONE}'")
+for i in $X1; do
+  echo "Instance ID: $i"
+  gcloud resource-manager tags bindings list --parent=//compute.googleapis.com/projects/$PROJECT_NUMBER/zones/$ZONE/instances/$i --effective --location=$ZONE 
 done
 
-``` 
+
+michael@cloudshell:~ (cuda-old)$ ./tags.sh 
+Instance ID: 3097255122501145313
+---
+namespacedTagKey: 583675367868/gpu
+namespacedTagValue: 583675367868/gpu/L4x2
+tagKey: tagKeys/281480420865053
+tagKeyParentName: organizations/583675367868
+tagValue: tagValues/281477109412436
+---
+inherited: true
+namespacedTagKey: 583675367868/environment
+namespacedTagValue: 583675367868/environment/development
+tagKey: tagKeys/281477004159305
+tagKeyParentName: organizations/583675367868
+tagValue: tagValues/281476455852818
+Instance ID: 5839359129841279351
+---
+inherited: true
+namespacedTagKey: 583675367868/environment
+namespacedTagValue: 583675367868/environment/development
+tagKey: tagKeys/281477004159305
+tagKeyParentName: organizations/583675367868
+tagValue: tagValues/281476455852818
+Instance ID: 8557521086831079305
+---
+inherited: true
+namespacedTagKey: 583675367868/environment
+namespacedTagValue: 583675367868/environment/development
+tagKey: tagKeys/281477004159305
+tagKeyParentName: organizations/583675367868
+tagValue: tagValues/281476455852818
+```
