@@ -475,6 +475,62 @@ updateTime: '2024-03-15T15:21:45.515777Z'
 
 ```
 
+##### Create Tag Value
+```
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags values create L4x2  --parent=tagKeys/281480420865053
+Waiting for TagValue [L4x2] to be created...done.                                                                                               
+createTime: '2024-03-15T15:25:49.385598Z'
+etag: vcOwj3mv2sVJl3simNyvFA==
+name: tagValues/281477109412436
+namespacedName: 583675367868/gpu/L4x2
+parent: tagKeys/281480420865053
+shortName: L4x2
+updateTime: '2024-03-15T15:25:49.385598Z'
+
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags values describe tagValues/281477109412436
+createTime: '2024-03-15T15:25:49.385598Z'
+etag: vcOwj3mv2sVJl3simNyvFA==
+name: tagValues/281477109412436
+namespacedName: 583675367868/gpu/L4x2
+parent: tagKeys/281480420865053
+shortName: L4x2
+updateTime: '2024-03-15T15:25:49.385598Z'
+
+```
+
+##### Attach tag key/value to resource
+- attaching directly to VM in this case
+
+```
+michael@cloudshell:~ (cuda-old)$ export TAG_RESOURCE_ID=//cloudresourcemanager.googleapis.com/projects/196717963363
+michael@cloudshell:~ (cuda-old)$ export TAGVALUE_NAME=tagValues/281477109412436
+
+list out tags on the org
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings list --parent=//cloudresourcemanager.googleapis.com/$RESOURCE_ID
+Listed 0 items.
+
+list out tags on the project
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings list --parent=//cloudresourcemanager.googleapis.com/projects/cuda-old
+Listed 0 items.
+
+and inherited via --effective
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings list --parent=//cloudresourcemanager.googleapis.com/projects/cuda-old --effective
+Listed 0 items.
+
+list out existing tags on the instance
+
+```
+
+##### Bind Tags
+```
+
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings create --tag-value=$TAGVALUE_NAME --parent=$TAG_RESOURCE_ID
+
+
+```
 ##### Query Tags
 
+```
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format='table(name,labels,params.resourceManagerTags,tags.list())'
 
+```
