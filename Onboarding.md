@@ -426,6 +426,7 @@ Multi organization single pane is possible (flat model) pending details....
 ### Resource Manager Tags
 
 - reference https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing
+- https://cloud.google.com/resource-manager/docs/tags/tags-overview?_gl=1*iyy0b4*_ga*NjE0MzMxMTI0LjE2Nzg5MTA2MTE.*_ga_WH2QY8WWF5*MTcxMDUyMzQzMS41My4xLjE3MTA1MjU0MzUuMC4wLjA.&_ga=2.52202094.-614331124.1678910611
 - Issue https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/729
 
 #### Query on Organization or Project level Resource Manager Tags at the GCE Instance level 
