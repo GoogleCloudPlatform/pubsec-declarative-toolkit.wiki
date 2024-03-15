@@ -424,7 +424,57 @@ Multi organization single pane is possible (flat model) pending details....
 # GCP Resources
 ## Resource Manager
 ### Resource Manager Tags
+
 - reference https://cloud.google.com/resource-manager/docs/tags/tags-creating-and-managing
 - Issue https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/729
+
+#### Query on Organization or Project level Resource Manager Tags at the GCE Instance level 
+- last update 20240315
+Tags can be created at the GCP Organization level or the project level - but not the folder level.
+
+
+##### Setup for Tags
+- Add a couple tags - one at the organization level and one at the project level
+- currently no tags setup
+<img width="1421" alt="Screenshot 2024-03-15 at 11 13 47" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/1967a6c1-7655-45c0-9696-68573fa6b90d">
+
+##### Create Tag Key
+```
+michael@cloudshell:~$ gcloud config set project cuda-old
+# create tag key
+michael@cloudshell:~ (cuda-old)$ TAG_NAME=gpu
+michael@cloudshell:~ (cuda-old)$ BOOT_PROJECT_ID=cuda-old
+michael@cloudshell:~ (cuda-old)$ ORGANIZATION_ID=$(gcloud projects get-ancestors $BOOT_PROJECT_ID --format='get(id)' | tail -1)
+michael@cloudshell:~ (cuda-old)$ SUPER_ADMIN_EMAIL=$(gcloud config list --format json|jq .core.account | sed 's/"//g')
+michael@cloudshell:~ (cuda-old)$ gcloud organizations add-iam-policy-binding $ORGANIZATION_ID --member=user:$SUPER_ADMIN_EMAIL --role=roles/resourcemanager.tagAdmin --quiet > /dev/null 1>&1
+Updated IAM policy for organization [583675367868].
+michael@cloudshell:~ (cuda-old)$ gcloud organizations add-iam-policy-binding $ORGANIZATION_ID --member=user:$SUPER_ADMIN_EMAIL --role=roles/resourcemanager.tagUser --quiet > /dev/null 1>&1
+Updated IAM policy for organization [583675367868].
+
+michael@cloudshell:~ (cuda-old)$ TAG_NAME=gpu
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags keys create $TAG_NAME --parent=$RESOURCE_ID
+Waiting for TagKey [gpu] to be created...done.                                                                                                  
+createTime: '2024-03-15T15:21:45.515777Z'
+etag: Xk0352M/9L4GEdKXgCZ9FQ==
+name: tagKeys/281480420865053
+namespacedName: 583675367868/gpu
+parent: organizations/583675367868
+shortName: gpu
+updateTime: '2024-03-15T15:21:45.515777Z'
+```
+##### Get Tag Key
+```
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags keys describe tagKeys/281480420865053
+createTime: '2024-03-15T15:21:45.515777Z'
+etag: Xk0352M/9L4GEdKXgCZ9FQ==
+name: tagKeys/281480420865053
+namespacedName: 583675367868/gpu
+parent: organizations/583675367868
+shortName: gpu
+updateTime: '2024-03-15T15:21:45.515777Z'
+
+```
+
+##### Query Tags
 
 
