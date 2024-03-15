@@ -521,16 +521,53 @@ list out existing tags on the instance
 
 ```
 
-##### Bind Tags
+##### Bind Tags to an instance
+
+
+https://cloud.google.com/compute/docs/tag-resources#adding_tags_to_a_resource
+```
+michael@cloudshell:~ (cuda-old)$ PROJECT_NUMBER=196717963363
+michael@cloudshell:~ (cuda-old)$ ZONE=us-central1-a
+michael@cloudshell:~ (cuda-old)$ VM_ID=3097255122501145313
+michael@cloudshell:~ (cuda-old)$ REGION=us-central1
+michael@cloudshell:~ (cuda-old)$ export TAGVALUE_NAME=tagValues/281477109412436
+
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings create --tag-value=$TAGVALUE_NAME --parent=//compute.googleapis.com/projects/$PROJECT_NUMBER/zones/$ZONE/instances/$VM_ID --location us-central1-a
+done: true
+response:
+  '@type': type.googleapis.com/google.cloud.resourcemanager.v3.TagBinding
+  name: tagBindings/%2F%2Fcompute.googleapis.com%2Fprojects%2F196717963363%2Fzones%2Fus-central1-a%2Finstances%2F3097255122501145313/tagValues/281477109412436
+  parent: //compute.googleapis.com/projects/196717963363/zones/us-central1-a/instances/3097255122501145313
+  tagValue: tagValues/281477109412436
+  tagValueNamespacedName: 583675367868/gpu/L4x2
 ```
 
-michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings create --tag-value=$TAGVALUE_NAME --parent=$TAG_RESOURCE_ID
+<img width="1438" alt="Screenshot 2024-03-15 at 12 22 12" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/f31d8c3f-f40f-4aee-97e5-e49dc70081f4">
 
+<img width="1414" alt="Screenshot 2024-03-15 at 12 26 01" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/1b03fc02-e35d-4037-a449-711d8f50480a">
 
-```
 ##### Query Tags
 
 ```
+# from Martin
 michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --format='table(name,labels,params.resourceManagerTags,tags.list())'
+NAME: instance-20240227-002215
+LABELS: {'container-vm': 'cos-stable-109-17800-147-15', 'running': 'magellan'}
+RESOURCE_MANAGER_TAGS: 
+TAGS: fingerprint=42WmSpB8rSM=
+
+NAME: nvidia-rtx-virtual-workstation-window-4-vm
+LABELS: {'goog-dm': 'nvidia-rtx-virtual-workstation-window-4'}
+RESOURCE_MANAGER_TAGS: 
+TAGS: fingerprint=ozGpPKykoWo=,items=['nvidia-rtx-virtual-workstation-window-4-deployment']
+
+```
+
+
+https://cloud.google.com/sdk/gcloud/reference/topic/filters
+
+```
+michael@cloudshell:~ (cuda-old)$ gcloud compute instances list --filter="tags.items=tagKeys/281480420865053"
+Listed 0 items.
 
 ```
