@@ -795,5 +795,66 @@ Checking
 https://cloud.google.com/sdk/gcloud/reference/resource-manager/tags/values/describe
 
 ```
+org level
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags keys list --parent=organizations/$ORGANIZATION_ID
+NAME: tagKeys/281477004159305
+SHORT_NAME: environment
+DESCRIPTION: 
 
+NAME: tagKeys/281480420865053
+SHORT_NAME: gpu
+DESCRIPTION: 
+
+NAME: tagKeys/97997085260
+SHORT_NAME: dev
+DESCRIPTION: dev
+
+project level inheritance only
+
+```
+There might be a problem with the same gpu tag/value on the org and the instance - adding a 2nd instance local tag
+same key but different value required
+https://cloud.google.com/resource-manager/docs/tags/tags-overview#inheritance
+
+<img width="1407" alt="Screenshot 2024-03-15 at 17 23 50" src="https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/assets/24765473/46de6a44-05f1-4663-a08b-cf0b2d919a04">
+
+##### Effective tag bindings - inheritance at the project level
+```
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings list --parent=//cloudresourcemanager.googleapis.com/projects/cuda-old
+---
+name: tagBindings/%2F%2Fcloudresourcemanager.googleapis.com%2Fprojects%2F196717963363/tagValues/281476455852818
+parent: //cloudresourcemanager.googleapis.com/projects/196717963363
+tagValue: tagValues/281476455852818
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings list --parent=//cloudresourcemanager.googleapis.com/projects/cuda-old --effective 
+---
+namespacedTagKey: 583675367868/environment
+namespacedTagValue: 583675367868/environment/development
+tagKey: tagKeys/281477004159305
+tagKeyParentName: organizations/583675367868
+tagValue: tagValues/281476455852818
+
+```
+
+##### Tags on the instance - including tag inheritance
+
+```
+michael@cloudshell:~ (cuda-old)$ PROJECT_NUMBER=196717963363
+michael@cloudshell:~ (cuda-old)$ ZONE=us-central1-a
+michael@cloudshell:~ (cuda-old)$ VM_ID=3097255122501145313
+michael@cloudshell:~ (cuda-old)$ REGION=us-central1
+michael@cloudshell:~ (cuda-old)$ gcloud resource-manager tags bindings list --parent=//compute.googleapis.com/projects/$PROJECT_NUMBER/zones/$ZONE/instances/$VM_ID --effective --location=$ZONE
+---
+namespacedTagKey: 583675367868/gpu
+namespacedTagValue: 583675367868/gpu/L4x2
+tagKey: tagKeys/281480420865053
+tagKeyParentName: organizations/583675367868
+tagValue: tagValues/281477109412436
+---
+inherited: true
+namespacedTagKey: 583675367868/environment
+namespacedTagValue: 583675367868/environment/development
+tagKey: tagKeys/281477004159305
+tagKeyParentName: organizations/583675367868
+tagValue: tagValues/281476455852818
+michael@cloudshell:~ (cuda-old)$ 
 ```
