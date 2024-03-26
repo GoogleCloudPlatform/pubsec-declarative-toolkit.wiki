@@ -1114,7 +1114,9 @@ reconcile result: 90 attempted, 90 successful, 0 skipped, 0 failed, 0 timed out
   kubectl delete gcp -n config-control --all
 ```
 
-## Delete the KCC GKE custer
+## Delete the KCC GKE cluster
+
+see section that should be moved here in 
 
 https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues?q=is%3Aissue+is%3Aopen+label%3Adelete
 
