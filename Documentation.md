@@ -40,4 +40,5 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 - tf-olxyz https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/360
 
 ### KCC LZ V2
+- automation https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/766
 - 
