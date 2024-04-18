@@ -37,8 +37,8 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 
 ## Queue
 ### Terraform LZ V3
-- tf-olxyz https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/360
+- tf-olxyz https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/360 temp copy until fork pubsec overlay on top of TEF V4 in https://github.com/terraform-google-modules/terraform-example-foundation/issues/1133
 
 ### KCC LZ V2
-- automation https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/766
-- 
+- current script automation via clean cso org deploy (on hold as of 202403) https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/766
+- older oi org full deploy https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/534
