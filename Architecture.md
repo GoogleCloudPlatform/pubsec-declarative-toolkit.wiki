@@ -90,7 +90,7 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 
 # Alternative Landing Zones
 - see all CSP landing zones known in https://github.com/orgs/CloudLandingZone/repositories?type=all
-- Public Sector PBMM Landing Zone V3 (Terraform) based on the TEF V4 (202403+) https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding off https://github.com/terraform-google-modules/terraform-example-foundation
+- Public Sector PBMM Landing Zone V3 (Terraform) based on the TEF V4 (202403+) https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding off https://github.com/terraform-google-modules/terraform-example-foundation see https://cloud.google.com/architecture/security-foundations
 
 - Managed by SSC Public Sector PBMM Landing Zone V2 (Kubernetes Config Controller) (202205+) - https://github.com/ssc-spc-ccoe-cei/gcp-documentation/blob/main/Landing%20Zone%20Operations/Building.md
 - Public Sector PBMM Landing Zone V2 (Kubernetes Config Controller) (202205+) - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/docs/landing-zone-v2
