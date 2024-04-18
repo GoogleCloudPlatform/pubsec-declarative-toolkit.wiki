@@ -35,3 +35,9 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOps#landing-zone-install
 - in progress - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/gh446-hub/solutions
 
+## Queue
+### Terraform LZ V3
+- tf-olxyz https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/issues/360
+
+### KCC LZ V2
+- 
