@@ -87,3 +87,11 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 - IaaS security - not serverless Firewall Plus
 
 ## Package: gatekeeper-policies
+
+# Alternative Landing Zones
+- see all CSP landing zones known in https://github.com/orgs/CloudLandingZone/repositories?type=all
+- Public Sector PBMM Landing Zone V3 (Terraform) based on the TEF V4 (202403+) https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding off https://github.com/terraform-google-modules/terraform-example-foundation
+
+- Managed by SSC Public Sector PBMM Landing Zone V2 (Kubernetes Config Controller) (202205+) - https://github.com/ssc-spc-ccoe-cei/gcp-documentation/blob/main/Landing%20Zone%20Operations/Building.md
+- Public Sector PBMM Landing Zone V2 (Kubernetes Config Controller) (202205+) - https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/tree/main/docs/landing-zone-v2
+- Public Sector PBMM Landing Zone V1 (Terraform) based on the TEF V1 (deprecated 202403) - https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/tree/main/z_2024_v020_pre_tef_v4
