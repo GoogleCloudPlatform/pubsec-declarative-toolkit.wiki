@@ -42,3 +42,4 @@ https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/blob/main/docs
 ### KCC LZ V2
 - current script automation via clean cso org deploy (on hold as of 202403) https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/766
 - older oi org full deploy https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/534
+- KCC cluster deletion, recreation and re-acquire of resources testing in https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/issues/794
