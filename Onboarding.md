@@ -2,7 +2,7 @@ use https://github.com/GoogleCloudPlatform/pubsec-declarative-toolkit/wiki/DevOp
 
 # Onboarding Procedures
 ## Google Workspace or Cloud Identity Accounts for Organization Onboarding
-- 
+- see https://github.com/ObrienlabsDev/blog/blob/main/google-cloud-onboarding.md or
 https://github.com/GoogleCloudPlatform/pbmm-on-gcp-onboarding/blob/v20240407/docs/google-cloud-onboarding.md
 ## Quota Increase
 
